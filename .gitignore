@@ -17,3 +17,7 @@ wandb/
 *.pth
 *.ckpt
 *.safetensors
+
+# Keep CS336 Assignment 3 official IsoFLOPs dataset
+!assignment3/data/
+!assignment3/data/isoflops_curves.json
