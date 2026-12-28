@@ -1,0 +1,19 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# Datasets, checkpoints, and experiment logs (keep test fixtures & snapshots)
+data/
+checkpoints/
+wandb/
+*.pth
+*.ckpt
+*.safetensors
