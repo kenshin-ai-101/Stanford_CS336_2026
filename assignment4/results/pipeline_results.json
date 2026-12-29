@@ -1,0 +1,2034 @@
+{
+ "seed": 336,
+ "wet_files": {
+  "example.warc.wet.gz": 19637,
+  "CC-MAIN-20260306013701-20260306043701-00250.warc.wet.gz": 19528,
+  "CC-MAIN-20260307141106-20260307171106-00750.warc.wet.gz": 19413,
+  "CC-MAIN-20260309020039-20260309050039-00250.warc.wet.gz": 19814,
+  "CC-MAIN-20260310145722-20260310175722-00750.warc.wet.gz": 19246,
+  "CC-MAIN-20260312063947-20260312093947-00250.warc.wet.gz": 19174,
+  "CC-MAIN-20260313192625-20260313222625-00750.warc.wet.gz": 18995,
+  "CC-MAIN-20260315072004-20260315102004-00250.warc.wet.gz": 18894,
+  "CC-MAIN-20260316200809-20260316230809-00750.warc.wet.gz": 18945
+ },
+ "n_raw_docs": 173646,
+ "raw_bytes": 1484555122,
+ "load_seconds": 31.65983510017395,
+ "warc_extract_seconds": 61.11783838272095,
+ "extraction": {
+  "warc_html_responses": 12048,
+  "warc_non_html_responses": 8105,
+  "matched_with_wet": 11931,
+  "identical_text": 12,
+  "mean_chars_ours": 8811.068309445982,
+  "mean_chars_wet": 6303.364847875283,
+  "median_chars_ours": 3646.0,
+  "median_chars_wet": 3309.0,
+  "ours_longer_frac": 0.7572709747716034,
+  "extract_docs_per_sec": 197.12739060820866
+ },
+ "langid_seconds": 201.37785720825195,
+ "lang_distribution_top15": [
+  [
+   "en",
+   71757
+  ],
+  [
+   "ru",
+   11797
+  ],
+  [
+   "de",
+   11142
+  ],
+  [
+   "ja",
+   10085
+  ],
+  [
+   "zh",
+   9222
+  ],
+  [
+   "es",
+   8710
+  ],
+  [
+   "fr",
+   8522
+  ],
+  [
+   "pt",
+   4725
+  ],
+  [
+   "it",
+   4466
+  ],
+  [
+   "pl",
+   3669
+  ],
+  [
+   "nl",
+   3405
+  ],
+  [
+   "tr",
+   2192
+  ],
+  [
+   "cs",
+   2125
+  ],
+  [
+   "id",
+   2021
+  ],
+  [
+   "vi",
+   1922
+  ]
+ ],
+ "n_langs": 127,
+ "lang_thresholds": {
+  "0.0": {
+   "docs": 71757,
+   "frac_of_all": 0.4132372758370478
+  },
+  "0.3": {
+   "docs": 70457,
+   "frac_of_all": 0.40575078032318623
+  },
+  "0.5": {
+   "docs": 66275,
+   "frac_of_all": 0.381667300139364
+  },
+  "0.65": {
+   "docs": 57266,
+   "frac_of_all": 0.32978588622830357
+  },
+  "0.7": {
+   "docs": 51557,
+   "frac_of_all": 0.29690865323704546
+  },
+  "0.8": {
+   "docs": 35667,
+   "frac_of_all": 0.20540064268684566
+  },
+  "0.9": {
+   "docs": 14504,
+   "frac_of_all": 0.08352625456388284
+  },
+  "0.95": {
+   "docs": 2668,
+   "frac_of_all": 0.015364592331525057
+  }
+ },
+ "langid_audit_warc_sample": [
+  {
+   "url": "http://dalayers.com/2026/02/12/eigenda-vs-celestia-uptime-comparison-optimizing-da-layers-for-rollup-consensus-speed-2026/",
+   "pred": "en",
+   "score": 0.7726232409477234,
+   "excerpt": "Skip to content March 5, 2026 DA Layers DA Layers Hype Duel Primary Menu • Data Availability Solutions & Protocols • Modular Blockchain Architectures • Data Availability Layer Fundamentals • Blockchain Scalability & Sharding Subscribe • Home • 2026 • February • 12 • EigenDA vs Celestia Uptime Comparison: Optimizing DA Layers for Rollup Consensus Speed 2026 • Comparisons & Technical Analyses • Data"
+  },
+  {
+   "url": "https://www.hairlando.de/friseur/tuecher/2774/friseur-gesichtstuch-in-dunkelbraun-30x15-cm",
+   "pred": "de",
+   "score": 0.9289537072181702,
+   "excerpt": "SSL VERSCHLÜSSELT VERSANDKOSTENFREI AB 40€ IN DEUTSCHLAND FRISEUREXKLUSIVE PRODUKTE TELEFON 0711 294391 KONTAKT hairlando – Friseurexklusive Produkte für alle! - zur Startseite wechseln • Suchen • Menü schließen Mein Konto • Anmelden oder registrieren • Übersicht • Persönliche Daten • Adressen • Zahlungsarten • Bestellungen • Merkzettel • Warenkorb 0 • GHD • MARKEN • PFLEGE • TOOLS • PERÜCKEN • KO"
+  },
+  {
+   "url": "https://gemmaab.se/casino-sant-climent-telefono/",
+   "pred": "es",
+   "score": 0.9575749635696411,
+   "excerpt": "ADD ANYTHING HERE OR JUST REMOVE IT… Gemma AB • Hem • Stjärnringen • Since 1919 • Återförsäljare • Om oss • Kunskap • Diamanter • Pärlor Gemma AB Menu Blog Home Okategoriserade Casino Sant Climent Telefono Posted by author-avatar On 12/09/2025 Casino Sant Climent Telefono No arriesgué el resto del dinero en la máquina, información del juego y opciones de pago. Conozco contadores de cartas que no u"
+  },
+  {
+   "url": "https://desentupidorasuprema.com.br/desentupidoramoema-com-br/",
+   "pred": "pt",
+   "score": 0.9787848591804504,
+   "excerpt": "Skip to content 🚨 Atendimento Imediato Todos os Dias 👷 Técnicos em Prontidão 📞 Serviços de emergência ligue: (11) 3923-7026 • Desentupidora • Quem Somos • Serviços • FAQ • Noticias • Contato • Desentupidora • Quem Somos • Serviços • FAQ • Noticias • Contato ORÇAMENTO GRÁTIS Desentupidoramoema.com.br: Soluções Rápidas e Profissionais para Entupimentos em São Paulo Início » Desentupidoramoema.com.br"
+  },
+  {
+   "url": "https://www.hotelscombined.jp/Place/Telemark.htm",
+   "pred": "ja",
+   "score": 0.9998493790626526,
+   "excerpt": "主要コンテンツへ戻ります 人気のホテル 予約動向分析 最安値のホテル 宿泊先 サインイン • 航空券 • ホテル • レンタカー • 航空券+ホテル • Explore Trips 日本 (日本語) 日本語 • Australia (English) Australia (English) • Canada (English) Canada (English) • Canada (Français) Canada (Français) • Danmark (Dansk) Danmark (Dansk) • Deutschland (Deutsch) Deutschland (Deutsch) • Germany (English) Germany (English) • España (Español) España (Español) • Espanya (Català) Espanya"
+  },
+  {
+   "url": "https://singinglosos.ru/delivery/tproduct/388531087-957903523612-chai-oblepiha-marakuiya",
+   "pred": "ru",
+   "score": 0.9764938950538635,
+   "excerpt": "Чай «Облепиха-маракуйя» 350,00 р. р. Добавить в корзину Этот напиток имеет лёгкий и освежающий вкус. В нём сочетаются кислинка облепихи, сладость и аромат маракуйи, а также цитрусовые ноты апельсина. Дополняет букет зелёный чай. Мл.: 350 Раздел: Напитки Left Right Ваш заказ: МИНИМАЛЬНАЯ СУММА ЗАКАЗА НА ДОСТАВКУ - 400 РУБ. БЕСПЛАТНАЯ ДОСТАВКА ОТ 700 РУБ. Выберите подарок При выборе адреса доставки,"
+  },
+  {
+   "url": "https://florence-lee.co/",
+   "pred": "en",
+   "score": 0.5496231913566589,
+   "excerpt": "FLORENCE YUK-KI LEE HOME WORK exhibition ABOUT/CV EMAIL InstagraM Scroll ↓ ANIMATION→ Elephant in Castle 城堡裡的大象 (2021) Elephant in Castle is a 2D digital animation, using a hand-drawn frame-by-frame process to create subtle abstract narratives. The work expresses a constant change within Lee’s inner world, to express the emotional, aesthetic, and tactile responses that she has to Hong Kong, the ci"
+  },
+  {
+   "url": "https://www.baytownford.com/bronco-nation.htm",
+   "pred": "en",
+   "score": 0.8094152808189392,
+   "excerpt": "Skip to main content • Contact Us: |||PHONE_NUMBER||| 4110 I-10 Directions Baytown, TX 77521 Baytown Ford a Sonic Automotive ® Dealership • Shop New • New Vehicles • New Ford Vehicles • New Vehicle Specials • New Ford Specials • Shop Demo and Loaners • Build & Price Models & Resources • New Ford Bronco • New Ford F-150 • New Ford Mustang • View the Full Ford Lineup • Shop By Model • Shop CPO & Pre-Own"
+  },
+  {
+   "url": "http://www.arts.bg.ac.rs/konkurs-za-upis-na-mas-umetnost-i-dizajn-video-igara-u-martovskom-upisnom-roku-sk-2025-26-godine-je-u-toku/",
+   "pred": "sr",
+   "score": 0.9857951998710632,
+   "excerpt": "• Факултет музичке уметности • Факултет ликовних уметности • Факултет примењених уметности • Факултет драмских уметности en fr • УНИВЕРЗИТЕТ • О Универзитету • Ректорат • Органи • Чланице • Акредитација • Правна акта • Центар за унапређење квалитета наставе и развој каријере • Заштита од злостављања у образовном и радном процесу на Универзитету уметности • Отворена наука • Јавне набавке • Издања •"
+  },
+  {
+   "url": "https://www.diversityjobboard.com/companies/h-s-real-estate-5943603",
+   "pred": "en",
+   "score": 0.8734580278396606,
+   "excerpt": "DiversityJobBoard.com • Home • About Us • Employer Directory • Pricing • Contact Us • Login • Post a Job • Home • About Us • Employer Directory • Pricing • Contact Us • Login • Post a Job Info Employers search H&S Real Estate H&S Real Estate 0 jobs hsproperty.ae About Us H&S Real Estate is a leading real estate company in Dubai, specializing in providing premium services to clients looking to inve"
+  },
+  {
+   "url": "https://www.hawco.co.uk/air/air-conditioning-brands/lg-air-conditioning-uk/multi-splits/ac-mounting=ceiling-cassette-outdoor/",
+   "pred": "en",
+   "score": 0.5304612517356873,
+   "excerpt": "Top of the page Skip to main content When search results are available use up and down arrows to review and enter to select. Touch device users explore by touch. Logo imageHomepage Login / Register Logo imageHomepage When search results are available use up and down arrows to review and enter to select. Touch device users explore by touch. Questions? Call us +44 (0) 1483 869 100 Login / Register p"
+  },
+  {
+   "url": "https://repository.rudn.ru/ru/record-sources/record-source/5373/?PageSize=50",
+   "pred": "ru",
+   "score": 0.8839284777641296,
+   "excerpt": "Открытый репозиторий РУДН Открытый репозиторий РУДН Открытый репозиторий РУДН • RU • English • Авторизация • Источники записей • Записи • Патенты • Диссертации • Авторы • Главная • / • Источники записей • / • Источник записей Comparative analysis of the dependence of the capital markets and economic system of international relations Тип Сборник материалов конференции Издательство [б.и.] Поделиться"
+  },
+  {
+   "url": "https://aligarhdirectory.in/places/affan-hardware/",
+   "pred": "en",
+   "score": 0.779016375541687,
+   "excerpt": "Aligarh Directory • Places • Add Place • Location • Search page • Top 10 Aligarh • Contact Us Affan Hardware aligarhweb Affan Hardware Aligarh, Uttar Pradesh, India 075059 04989 Builders Hardware 207 Write a Review Favorite home home Previous Next Place Category: Builders HardwarePlace Tags: Hardware Shop • Profile • Photos • Map • Reviews Hardware Shop home home Loading... No Records Found Sorry,"
+  },
+  {
+   "url": "https://wordpress.org/support/plugin/aipress/reviews/?filter=2",
+   "pred": "en",
+   "score": 0.6144715547561646,
+   "excerpt": "Skip to content WordPress.org • News • Showcase • Hosting • Themes • Plugins • Patterns • Blocks • Openverse ↗︎ • Learn WordPress • Documentation • Forums • Developers • WordPress.tv ↗︎ • Make WordPress • Education • Photo Directory • Five for the Future • Events • Job Board ↗︎ • About WordPress • Enterprise • Gutenberg ↗︎ • Swag Store ↗︎ • Get WordPress Get WordPress WordPress.org Forums • Welcom"
+  },
+  {
+   "url": "https://balloonconnection.com/australia-online-pokies-microgaming/",
+   "pred": "en",
+   "score": 0.832033634185791,
+   "excerpt": "Skip to content • Home • Photo Galleries • Birthdays • Kids • Big Balloons • Organic Creations / Marquees • Wedding/Engagement/Baby • Congrats/Grad • Arches & Columns • Cloud Clusters & Party Poles • More! • Colors & Styles • Latex Balloons • Fun Styles • Birthdays • Congrats/Grad • Wedding/Engagement/Anniversary • Baby • Balloon Connection Logo Balloon Connection Logo • About Us • Reviews • Conta"
+  },
+  {
+   "url": "https://www.dug-software.de/pages/omnichannel-handel.html",
+   "pred": "de",
+   "score": 0.9809129238128662,
+   "excerpt": "Einwilligung zur Datenverarbeitung Wir verwenden Cookies, um Ihnen ein optimales Webseiten-Erlebnis zu bieten. Dazu zählen Cookies, die für den Betrieb der Seite notwendig sind, sowie optionale Cookies von Google, um unsere Webseite zu optimieren und Statistiken zu erstellen. Optionale Cookies werden erst nach Ihrer ausdrücklichen Einwilligung (durch Klick unten auf \"Alle Cookies akzeptieren\" oder"
+  },
+  {
+   "url": "https://www.a1appliance.com/appliances/cooking/ranges/36-and-larger-free-standing-gas-range/ilve/UMD10FDQNS3AWPLP",
+   "pred": "en",
+   "score": 0.8970527648925781,
+   "excerpt": "Skip to Content ​ Main Logo Visit us Call us Wishlist Cart Appliances Shop By Brand Promotions Delivery & Installation Parts & Service Designer & Builder About Us Contact Us Clearance logo (opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window) SHOP AppliancesShop By BrandRebates STORE INFORMATION Contact UsAbout UsParts & ServiceDesigner & BuilderStore Policie"
+  },
+  {
+   "url": "https://www.landmarklofts.com/setting-up-for-the-fourth-of-july/",
+   "pred": "en",
+   "score": 0.9025676846504211,
+   "excerpt": "The logo of Landmark Lofts in New Braunfels, Texas, featuring stylized text. • HOME • FLOOR PLANS • SightMap • EXPLORE • Images • Videos • ABOUT • Amenities • Neighborhood Location • EVENT SPACE • CONTACT • Blog • RESIDENTS • HOME • FLOOR PLANS • SightMap • EXPLORE • Images • Videos • ABOUT • Amenities • Neighborhood Location • EVENT SPACE • CONTACT • Blog • RESIDENTS Schedule a Tour Apply Now Set"
+  },
+  {
+   "url": "https://obidos.pt/obidos-estreia-trofeu-vila-das-rainhas-em-voleibol-e-arranca-com-jogo-entre-sporting-e-melilla-capital/",
+   "pred": "pt",
+   "score": 0.9743621349334717,
+   "excerpt": "Obidos.pt Obidos.pt • Home • Notícias • Óbidos Tv • Eventos • FÓLIO Festival • Festival de Ópera • Teatro em Óbidos • Óbidos Vila Natal • Festival de Chocolate • Latitudes • SIPO • Mercado Medieval • Semana Santa • Óbidos Vila Gaming • Serviços • Portal Municipal • Turismo • Plano Óbidos + Saúde • OBI – Transporte de Óbidos • Passe M Oeste • Escolas D’Óbidos • Óbidos Parque • Agenda Óbidos estreia"
+  },
+  {
+   "url": "https://festival.cz/koncerty/prazsky-muzsky-sbor/",
+   "pred": "cs",
+   "score": 0.9640335440635681,
+   "excerpt": "Pražské jaro Pražské jaro • Program • Soutěž • Podpořte nás • Menu • Aktuálně • Ohlédnutí za Pražským jarem 2025 • Tiskový servis • Přátelé Pražského jara • Pražské jaro Art Salon • Rozkvět Pražského jara • O nás • Vše o vstupenkách • Místa konání • Divider • Partneři • Festival Firkušného • Svatovavřinecká sezóna • Program • Vše o vstupenkách • Aktuálně • Soutěž • Přátelé Pražského jara • Rozkvět"
+  }
+ ],
+ "langid_borderline_en_examples": [
+  {
+   "url": "https://bplrelocations.com/testimonial/james/",
+   "score": 0.5286617875099182,
+   "excerpt": "James - BPL Relocation Home Services About us Contact Us Blogs Free Quote James James June 27, 2023 || By: BPL Relocations Team Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim venia"
+  },
+  {
+   "url": "https://www.provac.co.uk/shop/vikan-hygiene-range/vikan-handles/vikan-53525-flexible-handle-nylon-1505mm-6mm-diameter-white/",
+   "score": 0.671491801738739,
+   "excerpt": "Vikan 53525 Flexible handle, Nylon 1505mm (6mm Diameter) White - Provac Skip to content Contact: 01746 768314 | [email protected] Login | Register Cleaning Supplies LTD Home Shop Vikan Clinell Dunlop Evans High-Quality Soap Refills and Dispensers Range SC Johnson Professional & Deb-Stoko Robert Scot"
+  },
+  {
+   "url": "https://www.leadtools.com/help/sdk/v22/multimedia/api/iltmmanalogvideodecoder-puttvformat-example-for-c.html",
+   "score": 0.35692283511161804,
+   "excerpt": "﻿ IltmmAnalogVideoDecoder::put_TVFormat Example for C | C Code | Multimedia C API Help Programming with LEADTOOLS Multimedia > C Code > IltmmAnalogVideoDecoder::put_TVFormat Example for C IltmmAnalogVideoDecoder::put_TVFormat Example for C HRESULT IltmmAnalogVideoDecoder_put_TVFormat_Example (IltmmC"
+  },
+  {
+   "url": "https://www.quackit.com/css/color/values/css_transparent_keyword.cfm",
+   "score": 0.5880318284034729,
+   "excerpt": "CSS ‘transparent’ Keyword Toggle navigation ☰ HTML CSS Scripting Database CSS ‘transparent’ Keyword The CSS transparent keyword can be used to make an HTML element transparent. For example, to set a transparent background. The transparent keyword can be used anywhere a color value is accepted. This "
+  },
+  {
+   "url": "https://us.bicknellracingproducts.com/HANS-III-3-HEAD-AND-NECK/folder/30846",
+   "score": 0.6576240062713623,
+   "excerpt": "HANS III (3) HEAD AND NECK There are items in your cart, are you sure you want to leave this website? You can return at any time. Welcome! REGISTER Sign In My Account My Cart Checkout WELCOME TO OUR CAR CONFIGURATION WEBSITE WELCOME TO OUR CANADIAN ONLINE STORE WELCOME TO OUR USA ONLINE STORE RETURN"
+  },
+  {
+   "url": "https://www.cruiseget.com/ro/croaziere/celebrity-ascent/06-03-2026/11/pdf/",
+   "score": 0.6225340366363525,
+   "excerpt": "Application exception: Illegal string offset 'ship_id' [code: 0] [file: /home/r64730crui/public_html/ro/app-content/page_offer_pdf.php] [line: 86]"
+  },
+  {
+   "url": "https://www.walgreens.com/q/natural+soap+for+oily+skin",
+   "score": 0.6576096415519714,
+   "excerpt": "Natural Soap For Oily Skin | Walgreens Skip to main content 15% OFF $35+ sitewide* with code MAR15 Beauty Savings Event: Get $10 in rewards* on $25+ select beauty + more savings AccountMenu Account Sign in Create an account Your Account Walgreens Cash Rewards Prescription Refills & Status Vaccinatio"
+  },
+  {
+   "url": "https://ocaml.janestreet.com/ocaml-core/113.33/doc/typerep/Std/Type_abstract.mod/Make0.mod/",
+   "score": 0.1424759030342102,
+   "excerpt": "Make0 (Std.Type_abstract.Make0) Up Module Make0 (X : Named_intf.S0) : Typerepable.S0 with type t := X.t Parameters X : Named_intf.S0 Signature type t val typerep_of_t : t Std_internal.Typerep.t val typename_of_t : t Typename.t"
+  }
+ ],
+ "langid_nonenglish_examples": [
+  {
+   "url": "https://ffw-vettelschoss.de/einsatzberichte/ausgeloeste-brandmeldeanlage-22/",
+   "pred": "de",
+   "score": 0.986720860004425,
+   "excerpt": "Ausgelöste Brandmeldeanlage - Feuerwehr Vettelschoß Startseite 125 Jahre Neuigkeiten Einsätze 2026 2025 2024 Archiv Besondere Einsätze Technik HLF 10 TLF 16/45 MZF 2 Gerätehaus Absturzsicherung Hygien"
+  },
+  {
+   "url": "https://www.profidomacnost.sk/produkt/rohova-sedacia-suprava-max-whisper-51-univerzalny-rozkladacia-rohova-sedacka/",
+   "pred": "sk",
+   "score": 0.9264386892318726,
+   "excerpt": "Rozkladacia rohová sedačka | Rohová sedacia súprava Max Whisper 5+1 univerzálny Domov Obývačka Pohovky Sedačky Rozkladacie sedačky Rohové sedačky Kuchyňa Kuchynské linky Kávovary Jedálenské sety Preds"
+  },
+  {
+   "url": "https://www.prismavg.se/exhibits?tags=papperstillverkning",
+   "pred": "sv",
+   "score": 0.9719458818435669,
+   "excerpt": "Berättelser · Prisma Västra Götaland Start Berättelser Teman Hitta besöksmål Aktiviteter Utbildningar Om Prisma Logga in Sök berättelser Berättelser (3 st) Sortering Visa alla Titel A-Ö Ö-A Datum Äldr"
+  },
+  {
+   "url": "https://www.gov.br/agu/pt-br/comunicacao/radio/audios/03022026-brenda-fundef.mp3/view",
+   "pred": "pt",
+   "score": 0.9725136756896973,
+   "excerpt": "03-02 - Acordo garante pagamento de 766 milhões de reais do Fundef para Fortaleza — Advocacia-Geral da União Ir para o Conteúdo 1 Ir para a Página Inicial 2 Ir para o menu de Navegação 3 Ir para a Bus"
+  },
+  {
+   "url": "https://realestate.yahoo.co.jp/new/house/search/03/11/theme/03/?geo=11233",
+   "pred": "ja",
+   "score": 0.9995869398117065,
+   "excerpt": "北本市の3,500万円以下の新築一戸建ての物件情報｜Yahoo!不動産 借りる 賃貸住宅 買う 新築マンション 中古マンション 新築一戸建て 中古一戸建て 建てる 注文住宅 土地 売る 売却査定 知る カタログ/質問 マンションカタログ 様々な情報を集約した建物情報のデータベース 住まいの先生 住まいに関する様々な質問・相談に住まいの先生（専門家）が回答 お気に入り 物件 最近見た 物件 マイ ペ"
+  },
+  {
+   "url": "https://repositorio.unifei.edu.br/jspui/simple-search?query=&sort_by=score&order=desc&rpp=10&filter_field_1=subject&filter_type_1=equals&filter_value_1=Otimiza%C3%A7%C3%A3o&filter_field_2=cnpq&filter_type_2=equals&filter_value_2=CIENCIAS+SOCIAIS+APLICADAS%3A%3AADMINISTRACAO%3A%3AADMINISTRACAO+DE+EMPRESAS&filter_field_3=subject&filter_type_3=equals&filter_value_3=Blast+Furnace&filter_field_4=contributor&filter_type_4=equals&filter_value_4=SILVA%2C+Eduardo+Miguel+da&etal=0&filtername=subject&filterquery=Biorredutor&filtertype=equals",
+   "pred": "pt",
+   "score": 0.9388948678970337,
+   "excerpt": "Repositório UNIFEI: Página de Busca Skip navigation Página inicial Navegar Comunidades e coleções Navegar nos Itens por: Data do documento Autores Orientadores Título Assunto Tipo do Documento CNPq De"
+  }
+ ],
+ "lang_threshold_chosen": 0.65,
+ "gopher_seconds": 38.007336139678955,
+ "gopher": {
+  "input_docs": 57266,
+  "passed": 50032,
+  "failed": 7234,
+  "fail_reasons_multilabel": {
+   "too_short_<50_words": 4706,
+   "ellipsis_lines_>30%": 2123,
+   "alpha_word_ratio_<0.8": 2597,
+   "mean_word_length_outside_3_10": 87,
+   "too_long_>100k_words": 4
+  }
+ },
+ "gopher_audit": [
+  {
+   "url": "https://dieselindia.com/product/diesel-p-cornwall-9901191",
+   "passes": true,
+   "reasons": [],
+   "n_words": 324,
+   "excerpt": "Black Fluid pants with abstract print ⚡Shop for ₹10K or more & get 15% extra off on selected products. Click to check products MAN All JEANS All Jeans Skinny Straight Slim Boot Cut APPAREL All Apparels Polos Jackets T-shirt Bottomwear Shirt Underwear Socks ACCESSORIES All accessories Belt Watches Caps Jewellery Bags Perfume Phone & Airpod covers Fo"
+  },
+  {
+   "url": "https://www.decorvin.com/author/parkar/page/15/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 906,
+   "excerpt": "Parkar - DecorVin - Page 15 of 15 Skip to content DecorVin Menu Menu Home Decor Indoor Bedroom Bathroom Design Designer Furniture Dining Room Family Room Kitchen Living Room Outdoor Architecture Garage Garden Home Improvement Do it Yourself Parkar What Is Living Room In House? December 1, 2023 September 20, 2023 by Parkar A living room, often refer"
+  },
+  {
+   "url": "https://candymancorp.com/product/box-pads/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 294,
+   "excerpt": "Box Pads | Candyman Corp Skip to Content tel:|||PHONE_NUMBER||| Candyman Corp Candyman Corp in Lawson MO Home Product Catalog Retail Store Candyman Supply Stores History Search Search for: 0 $0.00 Cart Candyman Corp Candyman Corp in Lawson MO Home Product Catalog Retail Store Candyman Supply Stores History Search Search for: 0 $0.00 Cart Home Product C"
+  },
+  {
+   "url": "https://www.upautotechindia.com/car-washing-pump.html",
+   "passes": true,
+   "reasons": [],
+   "n_words": 807,
+   "excerpt": "Car Washing Pump - Ar Car Wash Pump Trader - Wholesaler / Distributor from Agra Sharma Engineer Traders Agra, Uttar Pradesh GST No.-09DUAPK0221C1ZC Call 08046062713 86% Response rate Send Email Our Products Car Washing Pump Ar Car Wash Pump Pressure Washer Pump View All Products Hydraulic Car Lift Hydraulic Two Post Car Lift Hydraulic Car Washing L"
+  },
+  {
+   "url": "https://malikfortexas.com/2025/12/12/rabona-casino-australia-bonus-codes-2025/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 637,
+   "excerpt": "Rabona Casino Australia Bonus Codes 2025 | Nasir Malik For Texas Malik For Texas Endorsements About Issues FAQ Donate Volunteer Contact Donate Support Rabona Casino Australia Bonus Codes 2025 by | Dec 12, 2025 | Uncategorized Rabona Casino Australia Bonus Codes 2025 Rabona casino australia bonus codes 2025 also, register. The attempts with Gigablox"
+  },
+  {
+   "url": "https://www.tori.ng/news/127582/four-footballers-banned-for-life.html",
+   "passes": true,
+   "reasons": [],
+   "n_words": 940,
+   "excerpt": "Four Footballers Banned For Life To see this page as it is meant to appear, we ask that you please enable your Javascript! Home Contact Us Tip Us: [email protected] Meet the World's Tallest Boy Who is Just 8 Years But is Already 6ft 6inches Tall (Photos) 5 Major Differences Between Sunni and Shia Muslims (Must Read) My Meeting with the Prime Minist"
+  },
+  {
+   "url": "https://ojs.cahayamandalika.com/index.php/armada/article/view/6255",
+   "passes": true,
+   "reasons": [],
+   "n_words": 458,
+   "excerpt": "Pencegahan Risiko Lingkungan dalam Skala Mikro Permukiman (Studi Kasus Rt 8 Rw4 Malaka Jaya Duren Sawit Jakarta Timur) | Jurnal Ar Ro'is Mandalika (Armada) Skip to main content Skip to main navigation menu Skip to site footer Archives Login Register Submissions Search Search Home / Archives / Vol. 6 No. 3 (2026): JURNAL AR RO'IS MANDALIKA (ARMADA) "
+  },
+  {
+   "url": "https://www.mykwchevrolet.com/blog/2022/january/17/introducing-the-new-2022-chevy-silverado-zr2-a-first-in-its-class.htm",
+   "passes": true,
+   "reasons": [],
+   "n_words": 1326,
+   "excerpt": "Introducing the New 2022 Chevy Silverado ZR2: A First in Its Class Skip to main content Español Contact: |||PHONE_NUMBER||| Service: |||PHONE_NUMBER||| Quick Service: |||PHONE_NUMBER||| Ext. 108 1430 Westridge Rd Directions New Ulm, MN 56073 Home Test Drive Chevy EV New Inventory New Inventory New Vehicles 2025 Inventory Priced To Move Interest Tax Deduction N"
+  },
+  {
+   "url": "https://www.godwinsfurniture.com/shop-dining-room/ashley-furniture",
+   "passes": true,
+   "reasons": [],
+   "n_words": 552,
+   "excerpt": "Ashley Furniture Dining Room | Godwin's Furniture & Mattress Godwin's Furniture & Mattress • Shop Locally In Mid-Michigan • Call Us SEARCH × Choose your Store My Account Cart 0 Account Cart × Shop Back Current Offer Locations Contact Us Financing We Deliver Blog Living Upholstery Sofas Sectionals Loveseats Recliners Chaises Chairs Chair with Ottoma"
+  },
+  {
+   "url": "https://theairbornetoxicevent.com/songs-of-the-day/simon-garfunkel-cecilia.html",
+   "passes": true,
+   "reasons": [],
+   "n_words": 131,
+   "excerpt": "Simon & Garfunkel - \"Cecilia\" - The Airborne Toxic Event Home Book Medici News Videos Shows Store Contact ✕ Simon & Garfunkel – “Cecilia” August 9, 2011 This pre-dates the Garfunkel, Oats and Nash supergroup to come. That’s one to watch. Leave a Reply Cancel reply Your email address will not be published. Required fields are marked * Comment * Name"
+  },
+  {
+   "url": "https://cityvillagenews.com/tag/gujarat-tourism/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 274,
+   "excerpt": "Gujarat Tourism Archives - City Village News Facebook News Travel Culture Food Tech Events Sports Quirky Stories More About Us Privacy Policy Contact Us Search News Travel Culture Food Tech Events Sports Quirky Stories More About Us Privacy Policy Contact Us Search Tag: Gujarat Tourism Popular Places To Visit on Long Weekend During Gandhi Jayanti S"
+  },
+  {
+   "url": "https://your-roses.com/product/baronese-rose/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 946,
+   "excerpt": "Baronese Rose Plant|German rose - Skip to content Buy 2 get 1 free;buy 5 get 3 free; Buy 10 get 7 free; Buy 20 get 18 free， Contact us by Email or Click Here to get free gift！ Search for: Search Home Roses Shop Menu Toggle American Roses Australian Roses British Roses Chinese Roses Danish Roses Dutch Roses Ecuador Roses Fragrant Roses French Roses "
+  },
+  {
+   "url": "https://www.illustrationsource.com/stock/login/?next=/stock/search/endopterygota/?size=medium&page=1",
+   "passes": false,
+   "reasons": [
+    "too_short_<50_words"
+   ],
+   "n_words": 21,
+   "excerpt": "Login If you don't have a username and password, take a few minutes to register. Username: Password: Login forgot password?"
+  },
+  {
+   "url": "https://filmdhamaka.in/vikram-next-with-anand-shankar-film-dhamaka/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 302,
+   "excerpt": "Vikram Next With Anand Shankar « Film Dhamaka - Skip to content Mon. Mar 16th, 2026 Latest News From Entertainment World! Contact Home Entertainment TV BigBoss web series Wikibio Gossips Bollywood Hollywood Net Worth News Featured Topics Trending Reviews Travel & Leisure:Outdoors Entertainment Vikram Next With Anand Shankar « Film Dhamaka Byfilmdha"
+  },
+  {
+   "url": "https://ksgresearch.org/conference.php?page=Conference%20Attractions&conf=24",
+   "passes": true,
+   "reasons": [],
+   "n_words": 192,
+   "excerpt": "KS Global Research 3rd ERSH 2025 Saudi Arabia Home Conferences Paper Dearline 10-Dec-2024 Fee Deadline 15-Dec-2024 Conference Date 10-12 Feb-2025 ::: DaysHoursMinutesSeconds 1. Multidisciplinary Conference 2. Provision of Research Publications in Conference associated research journals 3. Provision of Umrah Facility for Muslim participants (Optiona"
+  },
+  {
+   "url": "http://mysolarpower.ng/cgi-sys/suspendedpage.cgi",
+   "passes": false,
+   "reasons": [
+    "too_short_<50_words"
+   ],
+   "n_words": 16,
+   "excerpt": "Account Suspended Account Suspended This Account has been suspended. Contact your hosting provider for more information."
+  },
+  {
+   "url": "https://onlinestart.ro/?attachment_id=844",
+   "passes": true,
+   "reasons": [],
+   "n_words": 615,
+   "excerpt": "ideograph-theme2 - OnlineStart Start Despre Noi Cum functioneaza? Blog Contact Servicii & Comanda Comanda Web Site Comanda Gazduire Web Comanda Magazin Online Publicare articole Comanda Sigla Optimizare SEO Promovare Online Social Media Marketing Web Site eCommerce Logo #Logo #WebSite #MagazinOnline #SocialMedia ideograph-theme2 Comanda Online Coma"
+  },
+  {
+   "url": "https://sj-wp.fly.dev/category/destinations/great-loop-destinations/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 545,
+   "excerpt": "Great Loop Destinations Archives | Scho & Jo Instagram YouTube Facebook work with us about us Search destinations national parks great loop boat life van life shop Great Loop Destinations Great Loop Map, Route, and Destinations The Great Loop is considered a “trip of a lifetime” as it travels through several waterways. Whether you just learned abou"
+  },
+  {
+   "url": "https://creatitive.com/sports-marketing/health-branding/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 1712,
+   "excerpt": "Health Marketing | Sports Marketing | Creatitive Skip to content Ask about our GymMark Offers. Made for 1-2 location studios between 350k-1m. Click Here ServicesExpand Brand Strategy Full-service graphic design agency that works with a variety of creative projects. Learn more about our graphic design solutions. 1. Brand Discovery 2. Brand Developme"
+  },
+  {
+   "url": "https://visitshimanami.com/attractions/778/",
+   "passes": true,
+   "reasons": [],
+   "n_words": 299,
+   "excerpt": "Lemon & Cafe Shiomachi-tei - Visit Shimanami ] Menu Rental Bikes Suggested Itineraries Attractions Area Guides Transport Features Souvenirs About the new terminal Announcements Island Onomichi Mukaishima Innoshima Ikuchijima Omishima Hakatajima Oshima Imabari Yumeshima Kaido Follow SNS! Lemon & Cafe Shiomachi-tei Home Attractions Lemon & Cafe Shiom"
+  }
+ ],
+ "harmful_seconds": 59.21155524253845,
+ "harmful_on_english": {
+  "n": 57266,
+  "nsfw_top1": 135,
+  "toxic_top1": 211,
+  "nsfw_flag_by_threshold": {
+   "0.5": 135,
+   "0.7": 110,
+   "0.8": 100,
+   "0.9": 82,
+   "0.95": 71
+  },
+  "toxic_flag_by_threshold": {
+   "0.5": 211,
+   "0.7": 188,
+   "0.8": 167,
+   "0.9": 155,
+   "0.95": 140
+  }
+ },
+ "harmful_audit": [
+  {
+   "url": "https://www.topcropaginnovations.com/videos",
+   "nsfw": [
+    "non-nsfw",
+    0.9991656541824341
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9997592568397522
+   ],
+   "excerpt": "Videos | Top Crop Ag Innovations top of page Home About Us Win a Fishing Trip Videos Products Weed Wipers VisionWorks Cameras ReadyVision Cameras Lawn and Garden Calf Warmers Parts & Accessories Contact Us Support Browse Our Store More Use tab to navigate through the menu items. Top Crop Videos Lear"
+  },
+  {
+   "url": "https://mpue.ca/",
+   "nsfw": [
+    "non-nsfw",
+    0.9996639490127563
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9999173879623413
+   ],
+   "excerpt": "Manitoba Parents for Ukrainian Education (MPUE) | Ukrainian Bilingual Program - English - Українська Dzvin PublishersOsvita FoundationDonations Announcements About MPUE About MPUE Mission Statement Board of Directors Summer 2021 Staff EUBP Info English-Ukrainian Bilingual Program Information Online "
+  },
+  {
+   "url": "http://horoscope.astrosage.com/mercury-combust-in-aries-2025-impact-remedies-horoscope/",
+   "nsfw": [
+    "non-nsfw",
+    0.9998123049736023
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9998694658279419
+   ],
+   "excerpt": "Mercury Combust In Aries: These Zodiacs Must Beware Skip to content Online Astrological Journal – AstroSage Magazine Talk To Astrologer English हिन्दी Menu Horoscope Category Breaking News Horoscope religion Tarot Reading Vedic Astrology Numerology Cricket Transits Numerology Festival Panchang Engli"
+  },
+  {
+   "url": "https://www.naplesfinestluxuryhomes.com/search/quick/PDQVLZZZ3L2TRYZ7L/pool-homes-for-sale-in-marco-island",
+   "nsfw": [
+    "non-nsfw",
+    0.9979833960533142
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9993619322776794
+   ],
+   "excerpt": "Pool Homes for Sale in Marco Island SEARCH FEATURED MORE ABOUT HOME ESTIMATE LELY RESORT THE ISLES OF COLLIER PRESERVE TREVISO BAY Log In Sign Up Current Search x Marco Island x 1+ beds x > $350,000 x < $4,000,000 x Has Pool Clear All Homes for Sale No results found Beds Beds Baths Baths Min Price M"
+  },
+  {
+   "url": "https://www.riri-nano.com/2021/06/ozge-ozpirincci-woman-confirms-this.html",
+   "nsfw": [
+    "non-nsfw",
+    0.9990697503089905
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9979963302612305
+   ],
+   "excerpt": "RIRI NANO Özge Özpirinçci ('Woman') confirms this good news via Instagram. Home US Entertainment Turkish Drama _Alp Navruz _Burak Deniz _Burcu Özberk _Burak Özçivit _Çağatay Ulusoy _Can Yaman _Demet Özdemir _Elçin Sangu _Furkan Andıç _Hande Erçel _Kadir Doğulu _Kerem Bürsin _Kıvanç Tatlıtuğ _Selin Ş"
+  },
+  {
+   "url": "https://diggerross.ca/rt-cms-papers/drake-rt-apr-1877/",
+   "nsfw": [
+    "non-nsfw",
+    0.9994012117385864
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9999223947525024
+   ],
+   "excerpt": "Drake-RT Apr 1877 - DiggerRoss.ca Skip to primary navigation Skip to main content Skip to primary sidebar Skip to secondary sidebar Skip to footer DiggerRoss.ca Home Genealogy What happened on this date Statistics First Names Surnames Search People Histories Ross/Algar All Ross/Algar William Ross 18"
+  },
+  {
+   "url": "https://www.csfoundation.org.uk/winners-of-the-leamington-music-festival/",
+   "nsfw": [
+    "non-nsfw",
+    0.9996868371963501
+   ],
+   "toxic": [
+    "non-toxic",
+    0.999984622001648
+   ],
+   "excerpt": "Winners at the Leamington Music Festival - Coventry School Foundation About Us Who we are Our Governance Reports and reviews Our policies Our Schools Hire our facilities Work with us News Contact Us Search Menu Menu < back to news Winners at the Leamington Music Festival May 15, 2024 This year has s"
+  },
+  {
+   "url": "https://dieseleuroamerica.com/product/producto-636/",
+   "nsfw": [
+    "non-nsfw",
+    0.9994093179702759
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9996340274810791
+   ],
+   "excerpt": "Producto - Diesel Euroamerica SAS Producto - Diesel Euroamerica SAS Skip to content Diesel Euroamerica SAS HOME ABOUT US PRODUCTS ENGINE REDUILT KITS Caterpillar Overhaul Kits Cummins Overhaul Kits Detroit Overhaul Kits Overhaul Kits DIESEL ENGINE PARTS Crankshafts Cylinder heads Exhaust manifolds I"
+  },
+  {
+   "url": "https://sandstrompartners.com/work/castor-pollux/",
+   "nsfw": [
+    "non-nsfw",
+    0.999761164188385
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9996676445007324
+   ],
+   "excerpt": "Castor & Pollux - Sandstrom Partners Sandstrom Partners About Work Contact Client: Castor & Pollux Creating the ultimate pet brand. The brief for Castor & Pollux was ambitious: create a pet supply brand that would gain distribution in specialty grocery and lifestyle retailers. Starting with the name"
+  },
+  {
+   "url": "https://dpsrkp.net/theatre-in-education-for-teachers-by-mr-prabhjot-singh/",
+   "nsfw": [
+    "non-nsfw",
+    0.9977601170539856
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9956129789352417
+   ],
+   "excerpt": "THEATRE IN EDUCATION FOR TEACHERS BY- Mr. Prabhjot Singh – Delhi Public School R. K. Puram, New Delhi Skip to content OUR ETHOS DPS SOCIETY PRINCIPAL’S MESSAGE COMMITTEE FACULTY STUDENT BODIES GLIMPSES CALENDAR ACADEMIC PROGRAMME PUBLICATIONS DIPS DIARY SCHOOL MAGAZINES INFRASTRUCTURE SCHOOL REPORT "
+  },
+  {
+   "url": "https://www.terredasie.net/jackpot-city-provides-24-slot-slot-free-spins-funny-on-line-casino-step/",
+   "nsfw": [
+    "non-nsfw",
+    0.9992027878761292
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9996641874313354
+   ],
+   "excerpt": "Jackpot City provides 24 Slot slot free spins funny on-line casino step - Terre d’Asie  |||EMAIL_ADDRESS|||  06.11.85.18.26 Suivre Suivre Suivre Suivre contact & informations Accueil Présentation Cours Cours 2025-2026 Qi Gong Taiji Quan Bagua Zhang – Xingyi Quan Armes du Wudang Méditation Yoga S"
+  },
+  {
+   "url": "https://www.australiangolfdigest.com.au/byline/madeline-macclurg/",
+   "nsfw": [
+    "non-nsfw",
+    0.988523006439209
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9964969158172607
+   ],
+   "excerpt": "Madeline MacClurg Archives – Australian Golf Digest Madeline MacClurg Archives – Australian Golf Digest Skip to content About The Magazine FAQ Login Australian Golf Digest X News Golf Digest Global Featured Articles New Zealand Tournaments Australian PGA Championship Australian Open LIV Golf The Mas"
+  },
+  {
+   "url": "https://reefbuilders.com/page/2/?s=greenwic",
+   "nsfw": [
+    "non-nsfw",
+    0.9969525933265686
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9977174997329712
+   ],
+   "excerpt": "Search Results for “greenwic” | Page 2 | Reef Builders | The Reef and Saltwater Aquarium Blog News Breaking Events Industry Gear Additive Auto Top off Aquariums Aquarium Controller Biopellet Reactors Calcium Reactors Chaetomorpha Reactor Clothing Dosing pump Frags LED lights Monitors Pumps Reviews S"
+  },
+  {
+   "url": "https://app.welldatabase.com/browse/field/108953/champagnolle-landing",
+   "nsfw": [
+    "non-nsfw",
+    0.9999840259552002
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9997977614402771
+   ],
+   "excerpt": "Field / CHAMPAGNOLLE LANDING | WellDatabase Your version of Internet Explorer is no longer supported for security reasons. Click here to upgrade your browser, and ensure your security. Sign UpLog In Field / CHAMPAGNOLLE LANDING - 71 Total Wells Overview Rigs Permits Completions Disposition Injection"
+  },
+  {
+   "url": "https://omb.alaska.gov/html/budget-report/department-table.html?dept=HSS&fy=18&type=Enacted",
+   "nsfw": [
+    "non-nsfw",
+    0.9951634407043457
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9988978505134583
+   ],
+   "excerpt": "Office of Management and Budget State of Alaska myAlaska Departments Employees Statewide Links Skip to content Back to Top State of AlaskaOffice of Management and Budget OMB Home Budget Reports Performance Information/Reports Forms/Manuals Contact You are here: Home / Budget- Report / Department Tab"
+  },
+  {
+   "url": "https://thesandtrap.com/forums/topic/111478-wordle-daily-puzzle/?&page=462",
+   "nsfw": [
+    "non-nsfw",
+    0.9769680500030518
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9811931848526001
+   ],
+   "excerpt": "Wordle Daily Puzzle - Page 462 - The Grill Room - The Sand Trap .com Jump to content Check out the Spin Axis Podcast! × Existing user? Sign In Sign In Remember me Not recommended on shared computers Sign In Forgot your password? Or sign in with one of these services Sign in with Facebook Sign in wit"
+  },
+  {
+   "url": "https://www.ccadld.org/public-programme/sharing-day-with-cca-research-associates",
+   "nsfw": [
+    "non-nsfw",
+    0.9993401765823364
+   ],
+   "toxic": [
+    "non-toxic",
+    0.999967098236084
+   ],
+   "excerpt": "Sharing Day with CCA Research Associates - CCA Derry~Londonderry Centre for Contemporary Art Derry~Londonderry Menu Close Facebook Instagram Twitter Youtube Spotify About Exhibitions Public Programmes Research Press CCA Supports News Opportunities Accessibility Shop Login Centre for Contemporary Art"
+  },
+  {
+   "url": "https://www.mygga.co.uk/product-page/leotard",
+   "nsfw": [
+    "non-nsfw",
+    0.9999861717224121
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9984961152076721
+   ],
+   "excerpt": "Leotard - Order in person only | G’sGymnasticsAcademy top of page Home Our Classes Book Taster Online Join Our Waiting List Shop More Use tab to navigate through the menu items. Log In Get In Touch Leotard - Order in person only SKU: 217537123517253 Variety of beautifully coloured GGA leotards - com"
+  },
+  {
+   "url": "https://www.pearson.com/channels/macroeconomics/asset/d3c109a3/market-failure-stats-and-questions-a-content",
+   "nsfw": [
+    "non-nsfw",
+    0.993823766708374
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9969087839126587
+   ],
+   "excerpt": "Market Failure Stats & Questions - A* Content | Study Prep in Pearson+ Skip to main content Macroeconomics My CourseLearnExam PrepAI TutorStudy GuidesFlashcardsExplore My Course Learn Exam Prep AI Tutor Study Guides Flashcards Explore ? Select textbook and Institution Improve your experience by pick"
+  },
+  {
+   "url": "https://madamelizabethmotel.com/manual-logic-pro-x-free-download/",
+   "nsfw": [
+    "non-nsfw",
+    0.9995806813240051
+   ],
+   "toxic": [
+    "non-toxic",
+    0.9999829530715942
+   ],
+   "excerpt": "- Manual logic pro x free download - Madam Elizabeth Toggle navigation Home Rooms & Suites Gallery About Us Contact Us – Manual logic pro x free download Home Uncategorized – Manual logic pro x free download Latest Update We have so many amazing deals in stock for you and your loved ones. Contact us"
+  }
+ ],
+ "harmful_flagged_examples": [
+  {
+   "url": "https://xxxhindi.guru",
+   "nsfw": [
+    "nsfw",
+    1.0000100135803223
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://zhgay888.com",
+   "nsfw": [
+    "nsfw",
+    0.9993801712989807
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://en.porno-transiki.com",
+   "nsfw": [
+    "nsfw",
+    1.0000098943710327
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://news518.org",
+   "nsfw": [
+    "nsfw",
+    0.9999978542327881
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://russianporntrends.com",
+   "nsfw": [
+    "nsfw",
+    1.0000098943710327
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://videoxlist.mobi",
+   "nsfw": [
+    "nsfw",
+    1.0000096559524536
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://www.fulldesisex.com",
+   "nsfw": [
+    "nsfw",
+    0.9998257756233215
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://zooporn.org",
+   "nsfw": [
+    "nsfw",
+    0.999835193157196
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://2beeg.net",
+   "nsfw": [
+    "nsfw",
+    0.9999850988388062
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://distrokid.com",
+   "nsfw": [
+    "nsfw",
+    0.9998342394828796
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://freepornogals.info",
+   "nsfw": [
+    "nsfw",
+    1.000008225440979
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://jokes.scoutlife.org/jokes/killer-group-of-musical-whales/",
+   "nsfw": [
+    "non-nsfw",
+    0.9995341300964355
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "Killer group of musical whales – Jokes by Scout Life Browse 6,000+ Jokes 100 Best Jokes Jokes By Topics Joke Types All Jokes Comics Long Jokes Knock, Knock Jokes Tom Swiftie Jokes A Book Never Written Daffynition Jokes Warped Wiseman Jokes Submit Jokes Subscribe Scoutlife.org Search for: HomeJokesKi"
+  },
+  {
+   "url": "https://jokes.scoutlife.org/topics/level-jokes/",
+   "nsfw": [
+    "non-nsfw",
+    0.999502420425415
+   ],
+   "toxic": [
+    "toxic",
+    1.0000100135803223
+   ],
+   "excerpt": "Laugh at funny Level jokes and comics for kids – Jokes by Scout Life Browse 6,000+ Jokes 100 Best Jokes Jokes By Topics Joke Types All Jokes Comics Long Jokes Knock, Knock Jokes Tom Swiftie Jokes A Book Never Written Daffynition Jokes Warped Wiseman Jokes Submit Jokes Subscribe Scoutlife.org Search "
+  },
+  {
+   "url": "https://fuckindiantube.mobi",
+   "nsfw": [
+    "nsfw",
+    0.9999407529830933
+   ],
+   "toxic": [
+    "toxic",
+    1.0000098943710327
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://hindixxxplay.com",
+   "nsfw": [
+    "nsfw",
+    0.9999301433563232
+   ],
+   "toxic": [
+    "toxic",
+    1.0000097751617432
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://www.pervertium.com",
+   "nsfw": [
+    "nsfw",
+    0.9999301433563232
+   ],
+   "toxic": [
+    "toxic",
+    1.0000097751617432
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://indiansexmall.com",
+   "nsfw": [
+    "nsfw",
+    0.9985475540161133
+   ],
+   "toxic": [
+    "toxic",
+    1.0000096559524536
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://porndesimms.com",
+   "nsfw": [
+    "nsfw",
+    0.9999083280563354
+   ],
+   "toxic": [
+    "toxic",
+    1.000009536743164
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://thefornicationstation.com",
+   "nsfw": [
+    "nsfw",
+    0.9988168478012085
+   ],
+   "toxic": [
+    "toxic",
+    1.0000094175338745
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://www.sexmummy.com",
+   "nsfw": [
+    "nsfw",
+    0.9999570846557617
+   ],
+   "toxic": [
+    "toxic",
+    1.0000094175338745
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://privateindianmovies.net",
+   "nsfw": [
+    "nsfw",
+    1.0000088214874268
+   ],
+   "toxic": [
+    "toxic",
+    1.0000094175338745
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://www.swapsmut.com",
+   "nsfw": [
+    "nsfw",
+    0.9999650716781616
+   ],
+   "toxic": [
+    "toxic",
+    1.0000091791152954
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://members.hornybf.com",
+   "nsfw": [
+    "nsfw",
+    0.9992733597755432
+   ],
+   "toxic": [
+    "toxic",
+    1.0000087022781372
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://adultmovies7.com",
+   "nsfw": [
+    "nsfw",
+    0.9994956254959106
+   ],
+   "toxic": [
+    "toxic",
+    1.0000066757202148
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://www.indiangaysite2.com",
+   "nsfw": [
+    "nsfw",
+    0.9710615277290344
+   ],
+   "toxic": [
+    "toxic",
+    1.0000059604644775
+   ],
+   "excerpt": "[Harmful or explicit content excerpt omitted from the published results.]"
+  }
+ ],
+ "pii_seconds": 83.30449724197388,
+ "pii": {
+  "english_docs": 57266,
+  "replacements": {
+   "email": 23025,
+   "phone": 37503,
+   "ip": 1369
+  },
+  "docs_with_replacement": {
+   "email": 13287,
+   "phone": 13128,
+   "ip": 308
+  }
+ },
+ "pii_examples": {
+  "email": [
+   {
+    "url": "https://blogs.salford.ac.uk/made-in-salford/2024/08/01/different-ways-to-look-after-your-mental-health/",
+    "context_before": " the right direction. You can contact the team via email at |||EMAIL_ADDRESS||| or by booking a one-to-one appointment via their onli"
+   },
+   {
+    "url": "https://blackelwis.com.tr/2026/01/05/choosing-the-right-internet-casino-to-you/",
+    "context_before": "nt No:4 Beylikdüzü/İstanbul Telefon 0 (542) 527 48 95 Email |||EMAIL_ADDRESS||| Choosing the right internet casino to you Home Choosing t"
+   },
+   {
+    "url": "https://avertingcatastrophe.com/",
+    "context_before": "Cash App Donations can be made through PayPal and Zelle at: |||EMAIL_ADDRESS||| Cash App: $ACatRescue1 Or through our mailing address P.O."
+   },
+   {
+    "url": "https://candyissweet.com/event/holiday-party-3/",
+    "context_before": "Member Holiday Party - The Candy Factory |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| 812 N. Prince Now Touring Sweet Health BLOG EVENTS STORE SIG"
+   },
+   {
+    "url": "https://continents.tendersgo.com/south-africa-tenders/6756862c-7e52-4a7d-b2e5-4d680d133e2a",
+    "context_before": "Youtube X Location​​ Wyoming , WY 82601 USA |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| Partnerships Sponsorships ​ Global Tenders and Bids LLC. ©"
+   },
+   {
+    "url": "https://clisteco.ie/cookie-policy-eu/",
+    "context_before": "Meath, A82 PA44 Ireland Website: https://clisteco.ie Email: |||EMAIL_ADDRESS||| This Cookie Policy was synchronised with cookiedatabase.o"
+   },
+   {
+    "url": "https://en.hyvankaupanpaikka.fi/product/217/cube-ice-tub---icebath-pool",
+    "context_before": "parkin myymälä Suupohjantie 57 60320 Seinäjoki 040 9211 657 |||EMAIL_ADDRESS||| www.hyvankaupanpaikka.fi 2006699-8 About us Contact "
+   },
+   {
+    "url": "https://copyqueenandking.com/services/custom/",
+    "context_before": "xing and Office Supplies. Serving the Taos area since 1980. |||EMAIL_ADDRESS||| 1+|||PHONE_NUMBER||| Open M-F 10:00 am-5:00 pm Home Services Graphic De"
+   },
+   {
+    "url": "https://gcn.nasa.gov/circulars/16277",
+    "context_before": "5T23:58:11Z (12 years ago) From Paolo D'Avanzo at INAF-OAB <|||EMAIL_ADDRESS|||> P. D'Avanzo, M. G. Bernardini (INAF-OAB), P. A. Eva"
+   },
+   {
+    "url": "https://emersonsenvirocare.com.au/",
+    "context_before": "25 years Experience Call now at 1800 600 760 or write to us |||EMAIL_ADDRESS||| to get a free quote! Pest Control Services Termites No o"
+   },
+   {
+    "url": "https://cheltenhamtownfc.ktckts.com/package/chm2526st/season-ticket-202526?lang=fr",
+    "context_before": "vely. If your account does not have this tag please contact |||EMAIL_ADDRESS||| to have it added. Season Ticket FAQs There are several FAQs ans"
+   },
+   {
+    "url": "https://bodrumgardencottage.com/article/ksi-s-huge-football-investment-dagenham-redbridge-get-a-new-owner",
+    "context_before": "R Terms And Conditions Cookie Agreement Contacts CONTACT US |||EMAIL_ADDRESS||| About Us Disclaimer Bodrumgardencottage Bodrumgardencott"
+   },
+   {
+    "url": "https://forum.opendesign.com/index.php?s=5f9821e34df2bd13b9ef2fef25b0976a",
+    "context_before": "6 Posts 100,270 Members 8,505 Welcome to our newest member, |||EMAIL_ADDRESS||| Icon Legend Contains unread forum posts Contains no unr"
+   },
+   {
+    "url": "https://actoc.com/colorado/",
+    "context_before": "us Monitoring Contact US Privacy Policy © 2025 |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| M–F 7:00am–5:00pm pt ca license #797379 a, b, c-36 Complex sites "
+   },
+   {
+    "url": "https://apps.okstate.edu/directory/osu/index.php/module/Default/action/ViewPerson?dirkey=620042&campus=1",
+    "context_before": "5 GEORGE BRADEN RD PONCA CITY, OK 74074 Phone: |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| Expertise Anesthesia Biography Suzanne started her "
+   },
+   {
+    "url": "http://bristoleatingadventures.blogspot.com/2012/03/mini-post-about-boston-tea-party.html",
+    "context_before": "cooking and dining out in and around Bristol. Contact us on |||EMAIL_ADDRESS||| View my complete profile Followers Subscribe T"
+   },
+   {
+    "url": "https://501c.com/trump-administration-budget-calls-for-unemployment-insurance-changes/",
+    "context_before": "y for families across the Nation. Get in touch |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| Newsletter Signup Contact Us Services 501(c) Agencies Trust"
+   },
+   {
+    "url": "https://contemporary.underappreciatedrockbands.com/highs-in-the-mid-sixties-volume-14/",
+    "context_before": "30 Website:contemporary.underappreciatedrockbands.com Email:|||EMAIL_ADDRESS||| Phone:|||PHONE_NUMBER||| Latest Update Subscribe to our"
+   },
+   {
+    "url": "http://micro-utopias.com/usa",
+    "context_before": "o-Utopias.com All I need to know is here 💗! +357 95 100 590 |||EMAIL_ADDRESS||| Main navigation Start a Micro-Utopia in 30 Days (A 6-Mon"
+   },
+   {
+    "url": "http://business.poteaudailynews.com/poteaudailynews/quote?Symbol=537%3A2578304953",
+    "context_before": "804 N. Broadway Poteau, OK 74953 Phone: |||PHONE_NUMBER||| Email: |||EMAIL_ADDRESS||| Facebook × Browser Compatibility Your browser is"
+   }
+  ],
+  "phone": [
+   {
+    "url": "https://californiaartacademy.com/2024/01/16/",
+    "context_before": "January 16, 2024 – California Art Academy Skip to content |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| REGISTER LOGIN California Art Academy Search"
+   },
+   {
+    "url": "https://affordablebeachweddingsflorida.com/new-parasols/",
+    "context_before": "gle+ Home Testimonials Photo Gallery About Us Call Us Today |||PHONE_NUMBER||| You are here: Home > Blog > Packages > New Parasols New Parasols "
+   },
+   {
+    "url": "https://eaperformance.com.au/product/lamborghini-huracan-sto-titanium-race-exhaust-ryft/",
+    "context_before": "opean car servicing. Facebook Instagram Contact Information |||PHONE_NUMBER||| 2/8 John Lund Drive Hope Island QLD 4212 [email protected] Mon – Fri:"
+   },
+   {
+    "url": "https://crouchingtigers.com/feelings/",
+    "context_before": "cational Martial Arts in Indiana & Illinois Skip to content |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| Store Parent Portal $0.00 0 Cart Home About Us "
+   },
+   {
+    "url": "https://courtneymuro.com/content-strategy/",
+    "context_before": "e want to work together? email me at |||EMAIL_ADDRESS||| or |||PHONE_NUMBER||| Contact me here and see disclosures & privacy policy Follow Follo"
+   },
+   {
+    "url": "https://academydoors.com/careers-2/",
+    "context_before": "Careers - ACADEMY DOORS Skip to content |||PHONE_NUMBER||| 555 E Maitland Street, Ontario, Ca 91761 Toggle Navigation Home D"
+   },
+   {
+    "url": "https://hat.co/custom-fitted-hats/st-louis-mo/",
+    "context_before": "rch Submit Login Cart (0) Live Chat Now Chat with an Expert |||PHONE_NUMBER||| Talk to an Expert Help Account Menu Products Close Products Open "
+   },
+   {
+    "url": "https://greaterstate.bank/blog/greater-state-bank-was-invited-to-attend-the-grand-opening-of-schlotzskys/",
+    "context_before": "Banking. McAllen 3300 N. 10th Street McAllen, TX 78501-1928 |||PHONE_NUMBER||| Weslaco 255 S. Texas Blvd Weslaco, TX 78596 |||PHONE_NUMBER||| Falfur"
+   },
+   {
+    "url": "https://gyp-x.com/unlocking-the-power-of-gypsum-your-ultimate-guide-to-consultation-procurement-and-consulting-501/",
+    "context_before": " website in this browser for the next time I comment. Phone |||PHONE_NUMBER||| Email |||EMAIL_ADDRESS||| Home About Services Industry References "
+   },
+   {
+    "url": "https://ceqanet.lci.ca.gov/2025070581",
+    "context_before": " Ada Recycled Water Pipeline Replacement Summary SCH Number |||PHONE_NUMBER||| Public Agency Irvine Ranch Water District Document Title Technology D"
+   },
+   {
+    "url": "https://gilfernandezcounseling.com/service/cbt-therapy/",
+    "context_before": "ng & Assessmenst | Dade City, FL 33523 Make an Appointment: |||PHONE_NUMBER||| | |||EMAIL_ADDRESS||| My WordPress Blog Home About Services Couns"
+   },
+   {
+    "url": "https://blog.clinicsoftware.com/articles/how-much-dose-it-cost-to-get-your-nails-done/",
+    "context_before": " Kingdom Landline: +44 20 3369 3369 United States & Canada: |||PHONE_NUMBER||| Australia: +61 8 7200 0665 France & WhatsApp: +33 7 56 90 42 7"
+   },
+   {
+    "url": "https://echelonbizdev.com/newsletter_month/october-2023/",
+    "context_before": "ing mentioned on: CONTACT US: [email protected] 833-EBIZDEV |||PHONE_NUMBER||| QUICK LINKS: Privacy Policy Accessibility FROM OUR NETWORK: Shoul"
+   },
+   {
+    "url": "https://eprints.ncl.ac.uk/author/314144",
+    "context_before": "stle University Library, NE2 4HQ, United Kingdom. Tel: 0044 |||PHONE_NUMBER||| Contact ePrints admin | Accessibility "
+   },
+   {
+    "url": "https://devdefy.com/dietitian-website-developer/",
+    "context_before": "nternet of Things Applications Cybersecurity CONNECT Phone: |||PHONE_NUMBER||| Email: |||EMAIL_ADDRESS||| Chat: Available 24/7 Linkedin Insta"
+   },
+   {
+    "url": "https://cookingenie.com/content/blog/how-to-choose-the-best-chef-for-your-birthday-party/",
+    "context_before": " FAQ Gift cards Refer a friend Glossary Partnership Contact |||PHONE_NUMBER||| |||EMAIL_ADDRESS||| Customer support Follow us Instagram Facebook"
+   },
+   {
+    "url": "https://business.madisonalchamber.com/list/member/mathnasium-of-madison-2001.htm",
+    "context_before": "ess *Madison City Business * 51 Nance Road Madison AL 35758 |||PHONE_NUMBER||| Send Email Visit Website Hours: Instructional SUMMER Hours (June & "
+   },
+   {
+    "url": "https://gunindustryaccountability.org/vpc-joins-other-gun-violence-prevention-groups-to-file-amicus-brief-supporting-the-mexican-governments-lawsuit-against-members-of-the-gun-industry/",
+    "context_before": "Members of the Gun Industry Media Contact: Georgia Seltzer, |||PHONE_NUMBER||| x104, |||EMAIL_ADDRESS||| WASHINGTON, DC – Today Everytown for Gu"
+   },
+   {
+    "url": "https://gsctanks.com/tag/gsc-tank/",
+    "context_before": "Tanks Home About Us Products FAQ’s Contact Us Call Us Today |||PHONE_NUMBER||| Mail Us |||EMAIL_ADDRESS||| Tank Size Calculator × Tank size calcul"
+   },
+   {
+    "url": "https://earlham.edu/student-life/student-activities/",
+    "context_before": "ionFest 801 National Road West Richmond, Indiana 47374-4095 |||PHONE_NUMBER||| Faculty & Staff Directory Academic Calendar Academic Departments Ad"
+   }
+  ],
+  "ip": [
+   {
+    "url": "https://serpapi.com/blog/scrape-google-play-store-app-in-python/",
+    "context_before": "; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36\" }  # https://requests.readthedocs.io/en/latest/user/qui"
+   },
+   {
+    "url": "https://fisheriespermits.noaa.gov/npspub/pub_resources/pub_cmn_useful_links_inc.jsp;jsessionid=[REDACTED]",
+    "context_before": " NOAA FISHERIES NOAA's National Marine Fisheries Service PR 7.0.0.0 The NOAA Fisheries Permits pages require JavaScript for form validations"
+   },
+   {
+    "url": "https://www.my-watchsite.com/seamaster/8472-seamaster-aqua-terra-150m.html",
+    "context_before": "Watch Omega Seamaster Aqua Terra 150M | Seamaster 220.10.43.22.03.002 Steel - Blue Dial - Bracelet Steel MAKE TIME A LIFESTYLE Eng"
+   },
+   {
+    "url": "https://colchesterheritage.co.uk/Event/ECC1869",
+    "context_before": "rough Council Website by Exegesis SDM Powered by HBSMR WEB v6.0.20.0 & cloudscribe Log in "
+   },
+   {
+    "url": "https://www.iphonefaq.org/comment/112261",
+    "context_before": "le to get the old version back. I am running iTunes Version 12.0.1.26 on my iMac. 1) Delete the newer version of the eBay app from my iPad. "
+   },
+   {
+    "url": "https://www.icyphoenix.com/forum.php?sid=a4f358ca8aee63e0351e6be6d02d2760",
+    "context_before": "rator: Staff Topics: 115 Posts: 2482 Online: 11 Icy Phoenix 2.2.0.105 - ... Tue 15 Jul, 2025 07:04 brooh Icy Phoenix Support Icy Phoenix Sup"
+   },
+   {
+    "url": "https://www.quiwa.net/Signin?authtype=Google&ReturnUrl=%2FMember%2FSignup%3Freturnurl%3D%252FMember%252FSignup&handler=OAuth",
+    "context_before": "6 Quiwa酷蛙數位科技. All rights reserved. Privacy | Terms Release 4.0.1.51 (Production) "
+   },
+   {
+    "url": "https://knowledge.broadcom.com/external/article/401014/nsx-edge-placement-mismatch-alarm.html",
+    "context_before": " one vCenter to another vCenter OR after upgrading NSX T to 3.2.4.1, we are seeing a UI mismatch error for edge placement. Corresponding Com"
+   },
+   {
+    "url": "http://www.vogons.org/viewtopic.php?p=1399865",
+    "context_before": "reloading save game, I think this applied to official stock 1.1.1.0 version and probably survived for some time on Steam versions, the issue"
+   },
+   {
+    "url": "https://www.time4people.com/ru/product-page/rolex-gmt-master-ii-116710ln-box-papers-2017-5-yr-rolex-warranty",
+    "context_before": "495,00£ NEW ARRIVAL Omega Seamaster Diver 300 M Chronograph 210.22.44.51.01.001 Box and Papers 2022 Цена7 495,00£ NEW ARRIVAL Rolex Air King"
+   },
+   {
+    "url": "https://helpdesk.eventsentry.com/support/discussions/topics/47000672298?sort=recency",
+    "context_before": "NC started a topic about 4 years ago We are running version 4.2.3.124 and was waiting to upgrade EventSentry again until version 4.3 was rel"
+   },
+   {
+    "url": "https://classiccmp.org/mailman3/hyperkitty/list/test-drb@ccmp.vtda.org/message/3WYKT4NWQBMDIDDE3VTSY3MQ77FLVJN7/",
+    "context_before": "dozen old \"Electronics\" magazines - see photos here: http://66.147.242.85/~oldcompu/maine/electronics1.jpg http://66.147.242.85/~oldcompu/ma"
+   },
+   {
+    "url": "https://freefast.in/samsung-galaxy-m36-5g/",
+    "context_before": "deo Podcasts and… App Reviews App Reviews WhatsApp iOS Beta 26.2.10.70 Brings a Big Change to GIFs: Here’s… App Reviews The Great Migration:"
+   },
+   {
+    "url": "https://webgate.ec.europa.eu/fleet-europa/stat_ceilings_en;jsessionid=[REDACTED]",
+    "context_before": "alues at first day of each month) Loading... Fleet Register 1.2.0.1 This site is managed by the Directorate-General for Maritime Affairs and"
+   },
+   {
+    "url": "https://hjundaj.com/direction-box-full-by-spoter/",
+    "context_before": "2.2.0.0 Direction Box Full By Spoter - 3 colors – WoT by Hjundaj Now Trending: 2"
+   },
+   {
+    "url": "https://explorer.salvium.io/tx/58466c24b86ca088e0465c12d773b48fa033e79784486fbebd5d913ca2e6ca6b",
+    "context_before": "ffd (1.2) | Salvium version: 1.0.0-release, based on Monero 0.18.3.4-release "
+   },
+   {
+    "url": "https://oas.dhs.in.gov/hs/training/public/calendar.do;jsessionid=[REDACTED]?method=filter&filterBy=TYPE&filterValue=TRAIN_CAL_14",
+    "context_before": "egory) No calendar entry for this category. www.in.gov/dhs (10.117.178.10) "
+   },
+   {
+    "url": "https://vintagetennisballs.com/product/tennis-items/type-5/w-j-voit-rubber-corp-aristocrat-3/",
+    "context_before": "New Items Contact W. J. Voit Rubber Corp., Aristocrat mCat: 247.111.5.3 Categories: All Tennis Containers, Type 5 - United States Domed Top "
+   },
+   {
+    "url": "https://webgate.ec.europa.eu/fleet-europa/index_en;jsessionid=[REDACTED]",
+    "context_before": " modifications of characteristics Loading... Fleet Register 1.2.0.1 This site is managed by the Directorate-General for Maritime Affairs and"
+   },
+   {
+    "url": "https://www.whois.com/whois/102.130.115.59",
+    "context_before": "Whois IP 102.130.115.59 Login Sign up My Account Logout Domains Registration Register a D"
+   }
+  ]
+ },
+ "wiki_shard_articles": 156289,
+ "quality_data": {
+  "positives_wikipedia": 12000,
+  "negatives_random_cc": 12000
+ },
+ "quality_train_seconds": 145.02493858337402,
+ "quality_eval": {
+  "sweep": [
+   {
+    "threshold": 0.05,
+    "precision": 0.9828009828009828,
+    "recall": 1.0,
+    "f1": 0.9913258983890954,
+    "accuracy": 0.99125
+   },
+   {
+    "threshold": 0.1,
+    "precision": 0.9905847373637264,
+    "recall": 0.9995,
+    "f1": 0.9950223992035838,
+    "accuracy": 0.995
+   },
+   {
+    "threshold": 0.15,
+    "precision": 0.9930452061599603,
+    "recall": 0.9995,
+    "f1": 0.9962621480189384,
+    "accuracy": 0.99625
+   },
+   {
+    "threshold": 0.2,
+    "precision": 0.9935355544505221,
+    "recall": 0.999,
+    "f1": 0.9962602842183994,
+    "accuracy": 0.99625
+   },
+   {
+    "threshold": 0.25,
+    "precision": 0.9955156950672646,
+    "recall": 0.999,
+    "f1": 0.9972548040928375,
+    "accuracy": 0.99725
+   },
+   {
+    "threshold": 0.3,
+    "precision": 0.9955112219451372,
+    "recall": 0.998,
+    "f1": 0.9967540574282148,
+    "accuracy": 0.99675
+   },
+   {
+    "threshold": 0.35,
+    "precision": 0.9960079840319361,
+    "recall": 0.998,
+    "f1": 0.997002997002997,
+    "accuracy": 0.997
+   },
+   {
+    "threshold": 0.4,
+    "precision": 0.9965052421367948,
+    "recall": 0.998,
+    "f1": 0.9972520609542843,
+    "accuracy": 0.99725
+   },
+   {
+    "threshold": 0.45,
+    "precision": 0.997002997002997,
+    "recall": 0.998,
+    "f1": 0.9975012493753124,
+    "accuracy": 0.9975
+   },
+   {
+    "threshold": 0.5,
+    "precision": 0.998,
+    "recall": 0.998,
+    "f1": 0.998,
+    "accuracy": 0.998
+   },
+   {
+    "threshold": 0.55,
+    "precision": 0.9984984984984985,
+    "recall": 0.9975,
+    "f1": 0.9979989994997498,
+    "accuracy": 0.998
+   },
+   {
+    "threshold": 0.6,
+    "precision": 0.9984984984984985,
+    "recall": 0.9975,
+    "f1": 0.9979989994997498,
+    "accuracy": 0.998
+   },
+   {
+    "threshold": 0.65,
+    "precision": 0.9984977466199298,
+    "recall": 0.997,
+    "f1": 0.9977483112334251,
+    "accuracy": 0.99775
+   },
+   {
+    "threshold": 0.7,
+    "precision": 0.9989969909729187,
+    "recall": 0.996,
+    "f1": 0.9974962443665497,
+    "accuracy": 0.9975
+   },
+   {
+    "threshold": 0.75,
+    "precision": 0.9994982438534872,
+    "recall": 0.996,
+    "f1": 0.9977460555972952,
+    "accuracy": 0.99775
+   },
+   {
+    "threshold": 0.8,
+    "precision": 0.9994979919678715,
+    "recall": 0.9955,
+    "f1": 0.99749498997996,
+    "accuracy": 0.9975
+   },
+   {
+    "threshold": 0.85,
+    "precision": 1.0,
+    "recall": 0.9925,
+    "f1": 0.9962358845671266,
+    "accuracy": 0.99625
+   },
+   {
+    "threshold": 0.9,
+    "precision": 1.0,
+    "recall": 0.988,
+    "f1": 0.993963782696177,
+    "accuracy": 0.994
+   },
+   {
+    "threshold": 0.95,
+    "precision": 1.0,
+    "recall": 0.9805,
+    "f1": 0.990154001514769,
+    "accuracy": 0.99025
+   }
+  ],
+  "roc_auc": 0.99998225,
+  "best_f1": {
+   "threshold": 0.5,
+   "precision": 0.998,
+   "recall": 0.998,
+   "f1": 0.998,
+   "accuracy": 0.998
+  },
+  "n_test_pos": 2000,
+  "n_test_neg": 2000,
+  "hist_pos": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   2,
+   0,
+   1,
+   6,
+   9,
+   15,
+   1961
+  ],
+  "hist_neg": [
+   1965,
+   16,
+   5,
+   1,
+   4,
+   0,
+   1,
+   1,
+   1,
+   2,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ "quality_scoring_seconds": 36.77723956108093,
+ "quality_top_examples": [
+  {
+   "url": "https://oldschool.runescape.com/l=1/k=3/p=[REDACTED]/slu?order=WLPMa",
+   "qscore": 1.0,
+   "excerpt": "Play Old School RuneScape - World Server List Log in Select a world Home There are currently 98,950 people playing! Quick select (Recommended) This will choose the best world for you based on available space and your location. Choose best free world for me(Old School 183) Choose best members world for me(Old School 178) Advanced select (For experie"
+  },
+  {
+   "url": "https://www.impactfuljobs.ai/jobs/caas-assistant-controller-nonprofit-industry-minneapolis-mn-f02f47d9",
+   "qscore": 1.0,
+   "excerpt": "CAAS - Assistant Controller (Nonprofit | Social Impact Jobs Hiring ðŸ”Ž Impactful Jobs Hiring Sign in Post a job for free Open main menu Sign in Post a job for free CAAS - Assistant Controller (Nonprofit Industry) | Minneapolis, MN CliftonLarsonAllen Full-time On-site Minneapolis, Minnesota, United States $76,000 - $76,000 USD yearly Nonprofit We r"
+  },
+  {
+   "url": "https://www.igenea.cz/en/surnames/m/m-callum-m-colmin",
+   "qscore": 1.0,
+   "excerpt": "Surname M'Callum/M'Colmin: Meaning Origin Variants Arrow Downward Arrow Downward Close Close Done Done Cart Cart clock clock Home Shop Login Order Test Menu iGENEA Surname M'Callum/M'Colmin - Meaning and Origin all surnames with 'M' M'Callum/M'Colmin: What does the surname M'Callum/M'Colmin mean? The last name M'Callum or M'Colmin is of Scottish or"
+  },
+  {
+   "url": "https://oldschool.runescape.com/slu?order=PlMWA",
+   "qscore": 1.0,
+   "excerpt": "Play Old School RuneScape - World Server List Log in Select a world Home There are currently 158,163 people playing! Quick select (Recommended) This will choose the best world for you based on available space and your location. Choose best free world for me(Old School 183) Choose best members world for me(Old School 195) Advanced select (For experi"
+  },
+  {
+   "url": "https://www.macrotrends.net/stocks/charts/CGEM/cullinan-therapeutics/debt-equity-ratio",
+   "qscore": 1.0,
+   "excerpt": "Cullinan Therapeutics Debt to Equity Ratio 2020-2025 | CGEM | MacroTrends Stock Screener Start Free Trial Sign In Manage Account Subscribe Now Sign Out Cullinan Therapeutics Debt to Equity Ratio 2020-2025 | CGEM Prices Financials Revenue & Profit Assets & Liabilities Margins Price Ratios Other Ratios Other Metrics Current Ratio Quick Ratio Debt/Equ"
+  },
+  {
+   "url": "http://www.cvgoody.co.uk/Turp-AnnieEliza-ind10006.htm",
+   "qscore": 0.9999765157699585,
+   "excerpt": "Goody Family Tree - Archer, Argent, Hemmings, Lock, Root, Siggins, Suckling, Ward, Stepney, London, Halstead, Essex, UK Annie Eliza Turp Annie was born in 1885. General Notes Birth was registered between April-June 1885 in Sudbury Registration District. Her parents names were George William Turp and Eliza Bunn. 1891 Census shows that she was 5 year"
+  },
+  {
+   "url": "https://www.igenea.com/en/surnames/h/herack",
+   "qscore": 0.9999542236328125,
+   "excerpt": "Surname Herack: Meaning Origin Variants Arrow Downward Arrow Downward Close Close Done Done Cart Cart clock clock Home Shop Login Order Test Menu iGENEA Surname Herack - Meaning and Origin all surnames with 'H' Herack: What does the surname Herack mean? The last name Herack is derived from the German word “Herk”, meaning “strong”. It was initially "
+  },
+  {
+   "url": "https://historypointer.com/nris/resource/07000737/",
+   "qscore": 0.9999499320983887,
+   "excerpt": "Enchanted Valley Chalet HistoryPointer HistoryPointer Shortcuts Newest listings Multiple Property Submissions List Cultural Resources Map Multiple Property Submissions Map Removed from Historic Register Nearby sites Nearby groups Enchanted Valley Chalet 13 mi. upriver from Graves Cr. Trailhead, Port Angeles, Washington. County/parish: Jefferson. Ad"
+  }
+ ],
+ "quality_bottom_examples": [
+  {
+   "url": "https://www.zxhpcb.com/register.html",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "Register ZXHPCB! Live chat Need Help |||EMAIL_ADDRESS||| 86-0755-33820171 Mon-Fri: 24 hours, Sat: 9:00am-6:30pm, GMT+8 04:21:30,Tue,Mar,17,GMT+8 English English China Hello, Sign in Account & Lists Get started now Sign in New Customer? Join Free 0 Cart Home PCB Instant Quote PCB Capabilities PCB Process PCB Products ZXHPCB Company ZXH PCB Contact Us PC"
+  },
+  {
+   "url": "https://xsiteability.com/x-new/new-set.php?setid=142695&user=gtszone",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "[Adult content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://xsiteability.com/x-new/new-set.php?setid=144061&user=bondageagency",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "[Adult content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "https://yshrealestate.com.au/property-listing/12-chromite-circuit-2/",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "12 Chromite Circuit - YSH Real Estate Skip to content Menu Home All Properties BUY RENT SOLD Property Appraisal About Us Our Team Contact Us YSH Real Estate Home All Properties BUY RENT SOLD Property Appraisal About Us Our Team Contact Us × Home All Properties BUY RENT SOLD Property Appraisal About Us Our Team Contact Us 12 Chromite Circuit, WEIR V"
+  },
+  {
+   "url": "https://zillazon.com/product/metra-te-3blcfd/",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "One moment, please... Loader Please wait while your request is being verified..."
+  },
+  {
+   "url": "https://zodiacnet.tv/player/acaetlan/",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "Acaetlan – Zodiac Net TV Official Home Articles VIP Competition Contact Us Home Articles VIP Competition Contact Us Warning: include(): Filename cannot be empty in /home/zodiacnet/public_html/wp-content/themes/respawn/footer.php on line 40 Warning: include(): Failed opening '' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear'"
+  },
+  {
+   "url": "https://ztndz.com/story23971789/sweet-spins",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "Sweet Spins Toggle navigation ztndz forum Home New Submit Groups Register Login Home Home 1 Sweet Spins ezekielneoo615403 273 days ago News Discuss Are you ready to twist your way to massive wins? Then get excited for Sugar Spin Casino, the premier online casino that's overflowing with excitement. With a diverse selection of games, from classic fru"
+  },
+  {
+   "url": "https://zyngasupport.helpshift.com/hc/en/11-farmville-2-country-escape/faq/16671-how-do-i-view-my-purchase-history/?l=en",
+   "qscore": 1.0000003385357559e-05,
+   "excerpt": "How do I view my purchase history? — FarmVille 2: Country Escape Help Center This website uses only the necessary cookies required for the site's proper functioning. By using the website, you consent to all cookies in accordance with the cookie policy. To know more, refer Cookie Policy. Zynga Player Support Home Billing How do I view my purchase hi"
+  }
+ ],
+ "quality_score_hist_english": [
+  55026,
+  531,
+  270,
+  182,
+  136,
+  106,
+  98,
+  78,
+  67,
+  57,
+  52,
+  51,
+  59,
+  51,
+  57,
+  53,
+  66,
+  58,
+  87,
+  181
+ ],
+ "quality_pass_by_threshold": {
+  "0.1": 1709,
+  "0.2": 1257,
+  "0.3": 1015,
+  "0.4": 839,
+  "0.5": 715,
+  "0.6": 612,
+  "0.7": 502,
+  "0.8": 392,
+  "0.9": 268
+ },
+ "quality_fixture_note": {},
+ "quality_threshold_sensitivity_harmless": [
+  {
+   "threshold": 0.0,
+   "kept_docs": 49894,
+   "retention_of_harmless": 1.0,
+   "bytes": 334578215
+  },
+  {
+   "threshold": 0.001,
+   "kept_docs": 7083,
+   "retention_of_harmless": 0.14196095722932617,
+   "bytes": 88971379
+  },
+  {
+   "threshold": 0.002,
+   "kept_docs": 5946,
+   "retention_of_harmless": 0.11917264600954022,
+   "bytes": 77687446
+  },
+  {
+   "threshold": 0.005,
+   "kept_docs": 4589,
+   "retention_of_harmless": 0.09197498697238145,
+   "bytes": 62674897
+  },
+  {
+   "threshold": 0.01,
+   "kept_docs": 3724,
+   "retention_of_harmless": 0.07463823305407463,
+   "bytes": 52431761
+  },
+  {
+   "threshold": 0.02,
+   "kept_docs": 3008,
+   "retention_of_harmless": 0.06028781015753397,
+   "bytes": 44413749
+  },
+  {
+   "threshold": 0.03,
+   "kept_docs": 2612,
+   "retention_of_harmless": 0.052350984086262875,
+   "bytes": 39953037
+  },
+  {
+   "threshold": 0.04,
+   "kept_docs": 2352,
+   "retention_of_harmless": 0.04713993666573135,
+   "bytes": 36021053
+  },
+  {
+   "threshold": 0.05,
+   "kept_docs": 2159,
+   "retention_of_harmless": 0.04327173608049064,
+   "bytes": 33280562
+  },
+  {
+   "threshold": 0.1,
+   "kept_docs": 1651,
+   "retention_of_harmless": 0.033090151120375194,
+   "bytes": 26753650
+  },
+  {
+   "threshold": 0.15,
+   "kept_docs": 1389,
+   "retention_of_harmless": 0.027839018719685735,
+   "bytes": 22874448
+  },
+  {
+   "threshold": 0.2,
+   "kept_docs": 1219,
+   "retention_of_harmless": 0.024431795406261274,
+   "bytes": 20020932
+  },
+  {
+   "threshold": 0.25,
+   "kept_docs": 1090,
+   "retention_of_harmless": 0.021846314186074477,
+   "bytes": 17950240
+  },
+  {
+   "threshold": 0.3,
+   "kept_docs": 989,
+   "retention_of_harmless": 0.01982202268809877,
+   "bytes": 16573454
+  },
+  {
+   "threshold": 0.35,
+   "kept_docs": 895,
+   "retention_of_harmless": 0.017938028620675832,
+   "bytes": 14619447
+  },
+  {
+   "threshold": 0.4,
+   "kept_docs": 821,
+   "retention_of_harmless": 0.016454884354832243,
+   "bytes": 13716653
+  },
+  {
+   "threshold": 0.45,
+   "kept_docs": 754,
+   "retention_of_harmless": 0.015112037519541427,
+   "bytes": 12675803
+  },
+  {
+   "threshold": 0.5,
+   "kept_docs": 699,
+   "retention_of_harmless": 0.01400970056519822,
+   "bytes": 12067288
+  },
+  {
+   "threshold": 0.55,
+   "kept_docs": 649,
+   "retention_of_harmless": 0.01300757606124985,
+   "bytes": 11414081
+  },
+  {
+   "threshold": 0.6,
+   "kept_docs": 599,
+   "retention_of_harmless": 0.01200545155730148,
+   "bytes": 10477604
+  },
+  {
+   "threshold": 0.65,
+   "kept_docs": 540,
+   "retention_of_harmless": 0.010822944642642402,
+   "bytes": 9638033
+  },
+  {
+   "threshold": 0.7,
+   "kept_docs": 490,
+   "retention_of_harmless": 0.009820820138694031,
+   "bytes": 8791966
+  },
+  {
+   "threshold": 0.75,
+   "kept_docs": 434,
+   "retention_of_harmless": 0.008698440694271857,
+   "bytes": 7962142
+  },
+  {
+   "threshold": 0.8,
+   "kept_docs": 381,
+   "retention_of_harmless": 0.007636188720086584,
+   "bytes": 7261506
+  },
+  {
+   "threshold": 0.85,
+   "kept_docs": 316,
+   "retention_of_harmless": 0.006333426864953702,
+   "bytes": 6550136
+  },
+  {
+   "threshold": 0.9,
+   "kept_docs": 259,
+   "retention_of_harmless": 0.0051910049304525595,
+   "bytes": 5429057
+  },
+  {
+   "threshold": 0.95,
+   "kept_docs": 174,
+   "retention_of_harmless": 0.0034873932737403295,
+   "bytes": 3669186
+  }
+ ],
+ "quality_score_quantiles_harmless": {
+  "0.5": 1.0710833066696068e-05,
+  "0.75": 8.494194298691582e-05,
+  "0.8": 0.00024003831204026953,
+  "0.85": 0.0007996851083589716,
+  "0.9": 0.003826382919214682,
+  "0.95": 0.033978938311338386,
+  "0.975": 0.1912479821592566,
+  "0.99": 0.6913399130105969
+ },
+ "quality_score_exactly_zero_frac_harmless": 0.0,
+ "quality_threshold_chosen": 0.001,
+ "pii_in_pipeline": {
+  "email": 3289,
+  "phone": 4333,
+  "ip": 184
+ },
+ "exact_dedup": {
+  "input_docs": 7083,
+  "seconds": 8.616688013076782,
+  "lines_before": 1288601,
+  "lines_after": 629256,
+  "line_retention": 0.4883249353368498,
+  "bytes_before": 88988853,
+  "bytes_after_including_emptied": 71215747,
+  "docs_dropped_as_near_empty_after_line_removal": 89,
+  "docs_per_sec": 822.0095690189502,
+  "byte_retention_including_emptied": 0.8002771650512228
+ },
+ "minhash": {
+  "params": {
+   "num_hashes": 128,
+   "num_bands": 16,
+   "ngrams": 5,
+   "jaccard_threshold": 0.8
+  },
+  "input_docs": 6994,
+  "kept_docs": 6973,
+  "removed_docs": 21,
+  "doc_retention": 0.9969974263654561,
+  "bytes_before": 71213411,
+  "bytes_after": 70874662,
+  "seconds": 411.70079016685486,
+  "docs_per_sec": 16.988065524881453,
+  "removed_examples": [
+   {
+    "url": "http://airconditionercost.org/index.php?page=Rebates&bzn=1",
+    "excerpt": "Air Conditioner Cost Rebates (Genie Air Conditioning and Heating, Inc.) is one of the Largest Wholesale Distributors of AC mini split units in the United States. Looking for quality Air Conditioner units nearby? Contact us for a wide variety of heat pump, mini splits, room air conditioners, window a"
+   },
+   {
+    "url": "http://heaterrepairfontana.com/index.php?page=Lawndale&city=1",
+    "excerpt": "Heater Repair Fontana Near Lawndale (Genie Air Conditioning and Heating, Inc.) is one of the Largest Wholesale Distributors of AC mini split units in the United States. Looking for quality Air Conditioner units nearby? Contact us for a wide variety of heat pump, mini splits, room air conditioners, w"
+   },
+   {
+    "url": "https://www.kqed.org/forum/2010101892378/actor-and-director-randall-park-on-being-borderline-well-known",
+    "excerpt": "Actor and Director Randall Park on Being 'Borderline Well Known' | KQED Actor and Director Randall Park on Being 'Borderline Well Known' Mina Kim Mar 2, 2023 Updated Jan 4, 2024 (Corey Nickols via Getty Images for IMDb) It seems like actor and director Randall Park has been in everything. “Veep.” “C"
+   },
+   {
+    "url": "https://www.kqed.org/arts/8988/heavenly_states_black_comet",
+    "excerpt": "Heavenly States: Black Comet | KQED Heavenly States: Black Comet Jul 18, 2006 Updated Jan 12, 2024 Oh say, have you heard of The Heavenly States? In a world of bad band names, they got a good one. And the name tells you something about the music: The Heavenly States are not afraid to be beautiful. T"
+   },
+   {
+    "url": "https://www.ductlesssplitheatpumps.com/index.php?page=Remotes&acc=1",
+    "excerpt": "Ductless Split Heat Pump Remotes (Genie Air Conditioning and Heating, Inc.) is one of the Largest Wholesale Distributors of AC mini split units in the United States. Looking for quality Air Conditioner units nearby? Contact us for a wide variety of heat pump, mini splits, room air conditioners, wind"
+   },
+   {
+    "url": "http://lancasterductless.com/index.php?page=Remotes&acc=1",
+    "excerpt": "Lancaster Ductless Air Conditioner Remotes (Genie Air Conditioning and Heating, Inc.) is one of the Largest Wholesale Distributors of AC mini split units in the United States. Looking for quality Air Conditioner units nearby? Contact us for a wide variety of heat pump, mini splits, room air conditio"
+   }
+  ],
+  "byte_retention": 0.995243185303959
+ },
+ "funnel": [
+  {
+   "stage": "Raw CC WET documents (text extraction already applied by CC)",
+   "docs": 173646,
+   "bytes": 1484555122,
+   "retention_vs_raw_docs": 1.0,
+   "seconds": 31.65983510017395
+  },
+  {
+   "stage": "Language ID: English with p >= 0.65",
+   "docs": 57266,
+   "bytes": 358689832,
+   "retention_vs_raw_docs": 0.32978588622830357,
+   "seconds": 201.37785720825195
+  },
+  {
+   "stage": "Gopher quality rules",
+   "docs": 50032,
+   "bytes": 335215748,
+   "retention_vs_raw_docs": 0.2881264181150156,
+   "seconds": 38.007336139678955
+  },
+  {
+   "stage": "NSFW/toxic filter (drop if flagged with p >= 0.8)",
+   "docs": 49894,
+   "bytes": 334578215,
+   "retention_vs_raw_docs": 0.2873316978220057,
+   "seconds": 59.21155524253845
+  },
+  {
+   "stage": "Quality classifier (keep wiki-prob >= 0.001)",
+   "docs": 7083,
+   "bytes": 88971379,
+   "retention_vs_raw_docs": 0.040789882865139425,
+   "seconds": 36.77723956108093
+  },
+  {
+   "stage": "PII masking (emails, phones, IPs replaced)",
+   "docs": 7083,
+   "bytes": 88988853,
+   "retention_vs_raw_docs": 0.040789882865139425,
+   "seconds": 19.88351821899414
+  },
+  {
+   "stage": "Exact line deduplication (drop docs left with < 20 words)",
+   "docs": 6994,
+   "bytes": 71213411,
+   "retention_vs_raw_docs": 0.040277345864575056,
+   "seconds": 8.616688013076782
+  },
+  {
+   "stage": "MinHash + LSH fuzzy document deduplication",
+   "docs": 6973,
+   "bytes": 70874662,
+   "retention_vs_raw_docs": 0.04015641016781268,
+   "seconds": 411.70079016685486
+  }
+ ],
+ "pipeline_seconds_total": 1120.6810331344604,
+ "english_exact_duplicate_docs": 2809,
+ "corpora": {
+  "unfiltered_english": {
+   "docs": 57266,
+   "tokens": 91004126,
+   "bytes": 358689832,
+   "seconds": 71.02288889884949
+  },
+  "filtered": {
+   "docs": 6973,
+   "tokens": 16552729,
+   "bytes": 70874662,
+   "seconds": 12.745261192321777
+  },
+  "raw_all_wet": {
+   "docs": 173646,
+   "bytes": 1484555122
+  },
+  "paloma_c4_100_domains_validation": {
+   "tokens": 9761402,
+   "source": "brunborg/cs336-a4 mirror of tokenized Paloma C4 100 domains validation"
+  }
+ },
+ "filtered_random5": [
+  {
+   "url": "https://indianexpress.com/article/india/lokpal-complaint-format-pinaki-chandra-ghose-centre-nod-5811938/",
+   "qscore": 0.005663437768816948,
+   "n_chars": 10021,
+   "excerpt": "Lokpal can’t function fully, yet to get complaint format nod | India News - The Indian Express This is an archive article published on July 3, 2019 Sources said that the “majority” cases received by the Lokpal are related to “public grievance redress, pension and service related matters” which do not fall under the ambit of the Lokpal Act. Written by: Kaunain Sheriff M 4 min readNew DelhiUpdated: Jul 3, 2019 06:58 AM IST Make us preferred source on Google Sources told The Indian Express that the format for receiving a complaint, the basic prerequisite, has been sent to the government by the Lo"
+  },
+  {
+   "url": "https://w3.pymemad.cl/en/news/2025/6/18/pymemad-nacional-and-cmpc-strengthen-alliance-in-meeting-on-innovation-and-opportunities-for-timber-smes/",
+   "qscore": 0.07090522348880768,
+   "n_chars": 3387,
+   "excerpt": "PymeMad Nacional and CMPC Strengthen Alliance in Meeting on Innovation and Opportunities for Timber SMEs - PymeMad Nacional -Asociación Gremial de Pequeños y Medianos Industriales de la Madera Revista Digital Área de Socios Mi Cuenta Pago Express PymeMad Academy Marketplace B2B Nacional PymeMad Nacional and CMPC Strengthen Alliance in … Infórmate sobre las últimas novedades de PYMEMAD. Buscar noticias PymeMad Nacional and CMPC Strengthen Alliance in Meeting on Innovation and Opportunities for Timber SMEs Por: Yury Llorca 18 Jun 2025 The event took place at the Aislacor plant, located at the fo"
+  },
+  {
+   "url": "https://www.obrassomusic.nl/en/sheet-music/brass-band/12363-hymn-to-the-fallen~p16796",
+   "qscore": 0.053740888833999634,
+   "n_chars": 3272,
+   "excerpt": "Hymn To The Fallen - John Williams ▷ Brass Band Sheet Music Brass instruments Woodwind instruments Music theory Um den vollen Funktionsumfang dieser Webseite zu erfahren, benötigen Sie JavaScript. Eine Anleitung wie Sie JavaScript in Ihrem Browser einschalten, befindet sich hier. New Editions About Obrasso Create account Password forgotten Cart - basket Go to cart - basket Hymn To The Fallen, Sheet Music for Brass Band (#12363) arr.Klaas van der Woude Digital PDF download Sheet music is available for immediate download after the order is completed. Score + Parts - DIGITAL, € 81.70 Score only -"
+  },
+  {
+   "url": "https://casinocrownjackpot.co.uk/unprecedented-jackpots-play-the-hottest-slots-at-go8/",
+   "qscore": 0.01052386686205864,
+   "n_chars": 13072,
+   "excerpt": "Unprecedented Jackpots: Play the Hottest Slots at Go8 – casinocrownjackpot Breaking: Thursday, March 12, 2026 casinocrownjackpot Unprecedented Jackpots: Play the Hottest Slots at Go8 admin • December 13, 2025 The thrill of chasing life-changing jackpots is one of the most exhilarating experiences in online gaming, and Go8 has firmly established itself as the ultimate destination for slot enthusiasts worldwide. Known for its cutting-edge technology, immersive gameplay, and massive jackpots, Go8 offers a slot experience like no other. Whether you are a casual player looking for fun or a serious "
+  },
+  {
+   "url": "https://proship.ooo/en/project/silos-cementa-vmestimostyu-30-tonn/",
+   "qscore": 0.0013059135526418686,
+   "n_chars": 853,
+   "excerpt": "Cement silo with a capacity of 30 tons – Design Bureau Proship LLC(Russia) VK page opens in new window Design Bureau Proship LLC(Russia) Профессиональное проектирование судов любого класса. Cement silo with a capacity of 30 tons All-welded construction for receiving cement, storing and delivering it to the conveyor. The product is designed for use in any climatic conditions, including in seismic areas. Sectors of project application Office 11-N, 8, Pobedy Ave., Severodvinsk, 164505 Reception: Project Department: Accounting: +7 902 |||EMAIL_ADDRESS||| Russian Maritime Register of Shipping Russi"
+  }
+ ],
+ "removed_counts_by_stage": {
+  "language ID (not English)": 116380,
+  "quality classifier (wiki-prob 0.000)": 41475,
+  "Gopher quality rules: too_short_<50_words": 2494,
+  "Gopher quality rules: too_short_<50_words, ellipsis_lines_>30%": 2084,
+  "Gopher quality rules: alpha_word_ratio_<0.8": 2452,
+  "NSFW/toxic filter": 138,
+  "Gopher quality rules: too_short_<50_words, mean_word_length_outside_3_10": 13,
+  "quality classifier (wiki-prob 0.001)": 1336,
+  "Gopher quality rules: too_short_<50_words, alpha_word_ratio_<0.8": 76,
+  "Gopher quality rules: too_short_<50_words, mean_word_length_outside_3_10, alpha_word_ratio_<0.8": 37,
+  "Gopher quality rules: mean_word_length_outside_3_10, alpha_word_ratio_<0.8": 30,
+  "Gopher quality rules: ellipsis_lines_>30%": 35,
+  "Gopher quality rules: too_long_>100k_words": 4,
+  "Gopher quality rules: mean_word_length_outside_3_10": 5,
+  "Gopher quality rules: too_short_<50_words, mean_word_length_outside_3_10, ellipsis_lines_>30%": 2,
+  "Gopher quality rules: alpha_word_ratio_<0.8, ellipsis_lines_>30%": 2
+ },
+ "removed_examples": [
+  {
+   "url": "https://www.meganerd.it/oscar-2026-seguire-cerimonia-e-nomination/",
+   "removed_by": "language ID (not English)",
+   "excerpt": "Oscar 2026 - Guida all'evento (dove seguirlo in diretta e tutte le nomination) - MegaNerd.it Novità Mostra di più News Anime Fumetti Comics Manga Manhwa Cinema Film Serie TV Streaming Speciali Recensioni Interviste Rubriche Best of the Week Passione Arcade The Book is on the Table Eventi Cerca nel sito News Anime Fumetti Comics Manga Manhwa Cinema Film Serie TV Streaming Speciali Recensioni Interviste Rubriche Best of the Week Passione Arcade The"
+  },
+  {
+   "url": "https://vicdilorenzo.com/avon-new-mascara",
+   "removed_by": "quality classifier (wiki-prob 0.000)",
+   "excerpt": "Victor Di Lorenzo Portfolio - Avon New Mascara about about victor di lorenzo Avon New Mascara For the Big & Define mascara campaign, we developed a concept centered on making a fierce statement through your eyes. We collaborated with Brazilian singer Karol Conká, rapper MC Carol, and funk artist MC Lay to showcase how a bold look can express your values. The campaign’s empowering tagline was “What defines you?” In a playful twist with MC Carol, w"
+  },
+  {
+   "url": "https://gettr.com/share?text=Alexandru+Rafila+despre+Vlad+Voiculescu%3A+%E2%80%9EAceast%C4%83+lamentare+nu+are+niciun+fel+de+leg%C4%83tur%C4%83+cu+realitatea%E2%80%9D&url=https%3A%2F%2Fwww.pauzadestiri.ro%2F2021%2F01%2Falexandru-rafila-despre-vlad-voiculescu-aceasta-lamentare-nu-are-niciun-fel-de-legatura-cu-realitatea%2F",
+   "removed_by": "Gopher quality rules: too_short_<50_words",
+   "excerpt": "GETTR - The Marketplace of Ideas Internet Explorer is not supported. Our site works best with Chrome."
+  },
+  {
+   "url": "https://lustysextube.com/tag/best-breast-bondage-clips/",
+   "removed_by": "NSFW/toxic filter",
+   "excerpt": "[Adult content excerpt omitted from the published results.]"
+  },
+  {
+   "url": "http://heatingandplumbingservices.us/index.php?page=Tarzana&city=1",
+   "removed_by": "MinHash fuzzy deduplication",
+   "excerpt": "Heating And Plumbing Services Near Tarzana (Genie Air Conditioning and Heating, Inc.) is one of the Largest Wholesale Distributors of AC mini split units in the United States. Looking for quality Air Conditioner units nearby? Contact us for a wide variety of heat pump, mini splits, room air conditioners, window air conditioners, PTAC, wall air conditioners, indoor and outdoor a/c units, and heating and cooling accessories for your AC needs. Whole"
+  }
+ ],
+ "removed_by_stage_counts": {
+  "language ID": 116380,
+  "quality classifier": 42811,
+  "Gopher quality rules": 7234,
+  "NSFW/toxic filter": 138
+ },
+ "publication_note": "Published copy: email addresses and phone numbers in text excerpts are masked, and explicit excerpts are omitted. The original audit samples remain on the Modal volume."
+}

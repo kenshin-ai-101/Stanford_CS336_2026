@@ -1,0 +1,134 @@
+{
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "model_config": {
+  "vocab_size": 50257,
+  "context_length": 512,
+  "d_model": 768,
+  "num_layers": 12,
+  "num_heads": 12,
+  "d_ff": 2048,
+  "rope_theta": 10000.0
+ },
+ "batch_size": 64,
+ "micro_batch_size": 16,
+ "steps": 1536,
+ "tokens_per_step": 32768,
+ "tokens_seen_per_run": 50331648,
+ "learning_rate": 0.0006,
+ "seed": 0,
+ "validation": "Paloma C4 100 domains validation (GPT-2 tokenized)",
+ "validation_tokens": 9761402,
+ "eval_windows": 512,
+ "runs": {
+  "filtered_dedup": {
+   "corpus_tokens": 16552729,
+   "epochs": 3.0406857986982088,
+   "parameters": 162148608,
+   "curve": [
+    {
+     "step": 0,
+     "tokens": 0,
+     "val_loss": 10.842400968074799,
+     "val_ppl": 51144.02585985703,
+     "elapsed_s": 11.864559650421143
+    },
+    {
+     "step": 128,
+     "tokens": 4194304,
+     "val_loss": 6.583144187927246,
+     "val_ppl": 722.8084056412654,
+     "elapsed_s": 63.69846439361572
+    },
+    {
+     "step": 256,
+     "tokens": 8388608,
+     "val_loss": 6.049809455871582,
+     "val_ppl": 424.03222549576435,
+     "elapsed_s": 103.38142943382263
+    },
+    {
+     "step": 384,
+     "tokens": 12582912,
+     "val_loss": 5.762345254421234,
+     "val_ppl": 318.0934649145275,
+     "elapsed_s": 142.7566361427307
+    },
+    {
+     "step": 512,
+     "tokens": 16777216,
+     "val_loss": 5.560943976044655,
+     "val_ppl": 260.06821865559436,
+     "elapsed_s": 182.59168076515198
+    },
+    {
+     "step": 640,
+     "tokens": 20971520,
+     "val_loss": 5.416453704237938,
+     "val_ppl": 225.07950700170719,
+     "elapsed_s": 221.89209961891174
+    },
+    {
+     "step": 768,
+     "tokens": 25165824,
+     "val_loss": 5.319008886814117,
+     "val_ppl": 204.18141478307734,
+     "elapsed_s": 261.2336814403534
+    },
+    {
+     "step": 896,
+     "tokens": 29360128,
+     "val_loss": 5.227209523320198,
+     "val_ppl": 186.27228913737358,
+     "elapsed_s": 301.0871350765228
+    },
+    {
+     "step": 1024,
+     "tokens": 33554432,
+     "val_loss": 5.16926583647728,
+     "val_ppl": 175.7857346243832,
+     "elapsed_s": 340.7929940223694
+    },
+    {
+     "step": 1152,
+     "tokens": 37748736,
+     "val_loss": 5.1277318596839905,
+     "val_ppl": 168.63419792779132,
+     "elapsed_s": 380.47089672088623
+    },
+    {
+     "step": 1280,
+     "tokens": 41943040,
+     "val_loss": 5.096736267209053,
+     "val_ppl": 163.48745624973432,
+     "elapsed_s": 419.7261884212494
+    },
+    {
+     "step": 1408,
+     "tokens": 46137344,
+     "val_loss": 5.081074595451355,
+     "val_ppl": 160.94691585841696,
+     "elapsed_s": 459.25106143951416
+    },
+    {
+     "step": 1536,
+     "tokens": 50331648,
+     "val_loss": 5.070331245660782,
+     "val_ppl": 159.22706188209884,
+     "elapsed_s": 499.3951790332794
+    }
+   ],
+   "final_val_loss": 5.070331245660782,
+   "final_val_ppl": 159.22706188209884,
+   "best_val_loss": 5.070331245660782,
+   "best_val_ppl": 159.22706188209884,
+   "best_step": 1536,
+   "train_seconds": 499.395272731781,
+   "tokens_per_second": 100785.19110658963,
+   "final_train_loss": 3.9780240058898926,
+   "tokens_seen": 50331648,
+   "last_step": 1536,
+   "status": "completed",
+   "compiled": true
+  }
+ }
+}
