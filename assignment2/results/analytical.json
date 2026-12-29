@@ -1,0 +1,178 @@
+{
+  "mixed_precision_accumulation": {
+    "fp32_accum_fp32_addend": 10.000133514404297,
+    "fp16_accum_fp16_addend": 9.953125,
+    "fp32_accum_fp16_addend": 10.00213623046875,
+    "fp32_accum_fp16_cast_fp32": 10.00213623046875,
+    "exact_expected": 10.0,
+    "fp16_representation_of_0_01": 0.01000213623046875,
+    "1000_times_fp16_0_01": 10.00213623046875
+  },
+  "model_accounting": {
+    "models": {
+      "small": {
+        "d_model": 768,
+        "d_ff": 3072,
+        "num_layers": 12,
+        "num_heads": 12,
+        "total_params": 128625408,
+        "params_fp32_gib": 0.47916698455810547,
+        "grads_fp32_gib": 0.47916698455810547,
+        "opt_adamw_fp32_gib": 0.9583339691162109,
+        "total_static_fp32_gib": 1.9166679382324219,
+        "sharded_opt_2gpu_static_gib": 1.4375009536743164,
+        "fsdp_2gpu_static_gib": 0.9583339691162109
+      },
+      "medium": {
+        "d_model": 1024,
+        "d_ff": 4096,
+        "num_layers": 24,
+        "num_heads": 16,
+        "total_params": 423183360,
+        "params_fp32_gib": 1.5764808654785156,
+        "grads_fp32_gib": 1.5764808654785156,
+        "opt_adamw_fp32_gib": 3.1529617309570312,
+        "total_static_fp32_gib": 6.3059234619140625,
+        "sharded_opt_2gpu_static_gib": 4.729442596435547,
+        "fsdp_2gpu_static_gib": 3.1529617309570312
+      },
+      "large": {
+        "d_model": 1280,
+        "d_ff": 5120,
+        "num_layers": 36,
+        "num_heads": 20,
+        "total_params": 969411840,
+        "params_fp32_gib": 3.6113405227661133,
+        "grads_fp32_gib": 3.6113405227661133,
+        "opt_adamw_fp32_gib": 7.222681045532227,
+        "total_static_fp32_gib": 14.445362091064453,
+        "sharded_opt_2gpu_static_gib": 10.83402156829834,
+        "fsdp_2gpu_static_gib": 7.222681045532227
+      },
+      "xl": {
+        "d_model": 2560,
+        "d_ff": 10240,
+        "num_layers": 32,
+        "num_heads": 32,
+        "total_params": 3406809600,
+        "params_fp32_gib": 12.691354751586914,
+        "grads_fp32_gib": 12.691354751586914,
+        "opt_adamw_fp32_gib": 25.382709503173828,
+        "total_static_fp32_gib": 50.765419006347656,
+        "sharded_opt_2gpu_static_gib": 38.07406425476074,
+        "fsdp_2gpu_static_gib": 25.382709503173828
+      },
+      "10B": {
+        "d_model": 4608,
+        "d_ff": 12288,
+        "num_layers": 50,
+        "num_heads": 36,
+        "total_params": 12832823808,
+        "params_fp32_gib": 47.80599403381348,
+        "grads_fp32_gib": 47.80599403381348,
+        "opt_adamw_fp32_gib": 95.61198806762695,
+        "total_static_fp32_gib": 191.2239761352539,
+        "sharded_opt_2gpu_static_gib": 143.41798210144043,
+        "fsdp_2gpu_static_gib": 95.61198806762695
+      }
+    },
+    "xl_residual_stream_fp32_mib": {
+      "128": 5.0,
+      "512": 20.0,
+      "2048": 80.0
+    },
+    "pytorch_attention_ss_fp32_gib": {
+      "256": {
+        "single_BxSxS_fp32_gib": 0.001953125,
+        "fwd_saved_S_and_P_fp32_gib": 0.00390625
+      },
+      "1024": {
+        "single_BxSxS_fp32_gib": 0.03125,
+        "fwd_saved_S_and_P_fp32_gib": 0.0625
+      },
+      "4096": {
+        "single_BxSxS_fp32_gib": 0.5,
+        "fwd_saved_S_and_P_fp32_gib": 1.0
+      },
+      "8192": {
+        "single_BxSxS_fp32_gib": 2.0,
+        "fwd_saved_S_and_P_fp32_gib": 4.0
+      },
+      "16384": {
+        "single_BxSxS_fp32_gib": 8.0,
+        "fwd_saved_S_and_P_fp32_gib": 16.0
+      }
+    }
+  },
+  "gradient_checkpointing": {
+    "N": 32,
+    "optimal_recursive_memory": "O(log N)",
+    "optimal_recursive_compute": "O(N log N)",
+    "single_recomp_optimal_k": "sqrt(N) (~5.66 for N=32, so k=4..8)",
+    "single_recomp_compute_overhead": "1 extra forward pass (+33% total fwd+bwd FLOPs, from 3x to 4x fwd)",
+    "chunk_grid": [
+      {
+        "chunk_size_k": 1,
+        "num_checkpoints": 32,
+        "sum_ckpts_plus_k": 33
+      },
+      {
+        "chunk_size_k": 2,
+        "num_checkpoints": 16,
+        "sum_ckpts_plus_k": 18
+      },
+      {
+        "chunk_size_k": 4,
+        "num_checkpoints": 8,
+        "sum_ckpts_plus_k": 12
+      },
+      {
+        "chunk_size_k": 6,
+        "num_checkpoints": 6,
+        "sum_ckpts_plus_k": 12
+      },
+      {
+        "chunk_size_k": 8,
+        "num_checkpoints": 4,
+        "sum_ckpts_plus_k": 12
+      },
+      {
+        "chunk_size_k": 16,
+        "num_checkpoints": 2,
+        "sum_ckpts_plus_k": 18
+      },
+      {
+        "chunk_size_k": 32,
+        "num_checkpoints": 1,
+        "sum_ckpts_plus_k": 33
+      }
+    ]
+  },
+  "parallelism_calcs": {
+    "example_params": {
+      "B": 65536,
+      "D": 4096,
+      "D_FF": 12288,
+      "C_flops_per_s": 989000000000000.0,
+      "W_bytes_per_s": 450000000000.0
+    },
+    "n_dp_max_exact": 30.819211324570272,
+    "n_dp_max_approx": 29.819211324570272,
+    "n_fsdp_max_exact": 30.819211324570272,
+    "n_tp_max_bwd_exact": 17.773306370070777,
+    "n_tp_max_fwd_exact": 9.386653185035389,
+    "n_2d_overlap_exact": 289.28924814005626,
+    "n_2d_overlap_approx": 250.08338363045064,
+    "n_2d_shared_exact": 83.08297955130438,
+    "n_2d_shared_approx": 62.52084590761266,
+    "ratio_overlap_to_shared_approx": 4.0
+  },
+  "tensor_parallel_backward_verification": {
+    "max_abs_errors_dx_dw1_dw2_dw3": [
+      3.552713678800501e-15,
+      5.329070518200751e-15,
+      2.6645352591003757e-15,
+      1.7763568394002505e-15
+    ]
+  }
+}
