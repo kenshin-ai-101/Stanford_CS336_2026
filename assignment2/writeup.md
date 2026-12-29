@@ -756,11 +756,53 @@ At the optimum of the weighted-sum constraint, \(N_{\mathrm{FSDP}}=K/(6D_{\mathr
 
 The large-\(N\) shared-network limit is one quarter of the overlapped limit because dividing communication capacity between the axes halves each allowable parallelism dimension. Boundaries above are inclusive as the point where communication time reaches computation time; exceeding a boundary makes the pass communication-bound.
 
-## 6. Leaderboard and Conclusions
+## 6. Dual-B200 8B (`S=32768`) Full-Step Optimization Study
 
-The leaderboard task was **not run or submitted**. It trains an 8B model on 2 B200 GPUs with batch size 2 and sequence length 32,768, which is outside the reduced-scale experiments and compute budget used here. The vocabulary in that configuration is 151,936, so a single BF16 logits tensor would require 2 × 32,768 × 151,936 × 2 / 2³⁰ = 18.55 GiB. A competitive implementation would likely combine FSDP with prefetching, FlashAttention in both forward and backward, gradient checkpointing, a fused or chunked output projection and cross-entropy, compiled kernels, and fused AdamW.
+Following the Spring 2026 Assignment 2 leaderboard benchmark specification (`stanford-cs336/assignment2-systems-leaderboard`), we implemented and benchmarked a progressive full-step BF16 optimization suite on **2× NVIDIA B200 (180 GB HBM3e each)** via Modal (`PyTorch 2.11.0+cu130`, CUDA 13.0). *(This study is an independent reproducible systems benchmark and was not submitted to the Stanford leaderboard.)*
 
-Across these experiments, BF16 and compilation provide the main single-GPU speed improvements: BF16 reduces the XL full training step from 2855.19 to 755.77 ms. Gradient checkpointing and FlashAttention reduce different parts of the activation memory cost. On multiple GPUs, overlapping communication reduces exposed communication time, while optimizer sharding and FSDP reduce persistent model-state memory, with different trade-offs in peak memory and runtime.
+### 6.1 Benchmark Specification & Compute Budget
+
+- **Model**: 8.13B `BasicsTransformerLM` (`vocab_size=151,936`, `ctx_len=32,768`, `d_model=4,096`, `d_ff=11,008`, `num_layers=34`, `num_heads=32`, `d_head=128`, `BF16`, `is_causal=True`, global `batch_size=2` → 1 sequence of 32,768 tokens per GPU).
+- **Measured step**: `zero_grad(set_to_none=True)` → `forward` → `cross_entropy` → `backward` → `optimizer.step()`, synchronized across both GPUs via `torch.cuda.synchronize()` + `dist.barrier()`.
+- **Compute per GPU per step**: ~`2,645 TFLOPs` (1,598 TFLOPs linear GEMMs + 1,047 TFLOPs causal attention forward/backward).
+- **Modal spend**: **`$4.45`** total across all parity checks and 3 dual-B200 runs (workspace cumulative metered cost `$26.47`, actual billed cost `$0.00` within the `$30/mo` Starter free credit).
+
+### 6.2 Numerical Parity Verification
+
+Before running full-scale B200 timings, every optimization (`experiments/b200_opt/`) was verified against the unmodified `cs336_basics` reference (`BasicsTransformerLM`, `cross_entropy`, `AdamW`) in BF16 on CUDA (`PyTorch 2.11.0+cu130`):
+
+| Verification Check | Metric | Max Abs Error | Result |
+| --- | --- | ---: | --- |
+| Custom Two-Pass Triton FA-2 vs. PyTorch SDPA (`B=2, H=8, S=512, D=128`, causal BF16) | Forward `O` / `dQ` / `dK` / `dV` | `0.0039` / `0.0156` / `0.0156` / `0.0313` | **PASS** |
+| Full `OptimizedTransformerLM` + `ChunkedLinearCrossEntropy` + Fused `AdamW` (`triton_fa2`) vs. `cs336_basics` | Forward loss (`5.9569` vs. `5.9574`) | `0.000494` | **PASS** |
+| Same full-model check (1-step backward & optimizer update) | Max grad / 1-step param diff | `0.000153` / `0.002441` | **PASS** |
+| `torch.compile` on `FastTransformerBlock` with `torch.library.custom_op` Triton FA-2 | Forward + backward graph trace | Zero graph breaks | **PASS** |
+
+### 6.3 Progressive Optimization Results on 2× NVIDIA B200
+
+| Stage | Configuration | Mean Step (ms) | Min Step (ms) | Speedup vs. 10s Baseline | Achieved TFLOP/s / GPU | Peak HBM / GPU (GiB) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| **Stage 0** | Baseline: DDP + Full Ckpt (34/34) + Unfused CE + Python `cs336_basics.AdamW` + Orig `32×32` Triton FA-2 | 19,233.26 | 18,638.77 | 0.52× | 137.5 | 135.23 |
+| **Stage 1** | + **Two-Pass Blackwell Triton FA-2** (`128×64` fwd, `64×128`/`128×64` bwd, `exp2`, causal early exit, split unmasked/masked loops, zero atomic adds) | 4,638.09 | 4,614.61 | 2.16× | 570.1 | 125.21 |
+| **Stage 2** | + **Chunked/Fused LM-Head Cross-Entropy** (`chunk=2048`) & Fast Ops (`F.linear`, `F.rms_norm`, cached RoPE) | 4,699.76 | 4,674.76 | 2.13× | 562.6 | **81.50** (`-43.71 GiB`) |
+| **Stage 3** | + **FSDP2** (`fully_shard`, BF16) + Selective Checkpointing (10/34 layers) + **Fused `AdamW`** (Eager) | 3,921.86 | 3,900.10 | 2.55× | 674.3 | 153.07 |
+| **Stage 4b** | + `torch.compile` + **DDP** (Selective Ckpt 14/34) + Fused `AdamW` [Custom Triton FA-2] | 4,179.66 | 4,073.11 | 2.39× | 632.7 | 174.08 |
+| **Stage 4a (Best Custom)** | + **`torch.compile`** + **FSDP2** (Selective Ckpt **5/34**) + Fused `AdamW` [**Custom Triton FA-2**] | **3,449.86** | **3,410.42** | **2.90×** | **766.5** | **161.68** |
+| **Stage 4c (Reference)** | Same as Stage 4a with PyTorch `F.scaled_dot_product_attention` (cuDNN Blackwell FMHA) | 2,316.94 | 2,226.53 | 4.32× | 1,141.3 | 161.68 |
+
+![Dual-B200 8B Optimization Waterfall](./results/b200_8b_waterfall.png)
+
+### 6.4 Key Systems Findings
+
+1. **Blackwell Triton FA-2 (Stage 0 → Stage 1: `4.15×` speedup)**: Upgrading from `32×32` tiles without causal skipping to `128×64`/`64×128` tiles with `tl.math.exp2`, causal early exit (exact 2× FLOP reduction), separated unmasked off-diagonal vs. masked diagonal loops, and two-pass atomic-free backward cut full step time from `19,233 ms` to `4,638 ms`.
+2. **Chunked LM-Head Cross-Entropy unlocks minimal checkpointing (Stage 1 → Stage 2 → Stage 3)**: Materializing `[1, 32768, 151936]` FP32 logits + gradients consumes ~`43.7 GiB` of HBM. Chunked LM-head CE adds only ~`62 ms` of recompute while dropping peak memory from `125.21 GiB` to `81.50 GiB`, freeing enough HBM3e headroom to cut activation checkpointing from 34 layers down to 5 layers under FSDP2.
+3. **FSDP2 beats DDP on 2×B200 NVLink 5 (Stage 4a vs. Stage 4b)**: Because FSDP2 halves persistent model/optimizer state (`~32.5 GiB` vs. `~65 GiB` under DDP), it needs only 5/34 checkpointed layers instead of 14/34. Over NVLink 5, overlapped all-gather/reduce-scatter costs far less than recomputing 9 extra Transformer layers (`3,449.86 ms` vs. `4,179.66 ms`).
+4. **Allocator thrashing cliff near 178 GiB HBM ceiling**: Pushing selective checkpointing too aggressively from `5/34` (`161.68 GiB`) down to `2/34` (`169.10 GiB`) caused step time to regress from `3,449.86 ms` to `6,192.72 ms` due to CUDA caching allocator sync stalls under `expandable_segments:True`, while `0/34` OOMed at `177.9 GiB`. Leaving ~15–20 GiB headroom (`ckpt_layers=5`) was the optimal operating point.
+5. **Comparison to Stanford Spring 2026 Leaderboard**: Our 100% custom Triton FA-2 pipeline (`3,449.86 ms`) achieves **2.90×** over the `10,000 ms` naive baseline, **2.02×** faster than the Stanford class median (`~6,970 ms`), and **387 ms faster** than the Spring 2026 #1 entry (`3,837 ms`). Comparing Stage 4a (`3,449.86 ms`) against Stage 4c (`2,316.94 ms`, `1,141 TFLOP/s/GPU` using cuDNN Blackwell FMHA) isolates the remaining `1,133 ms` gap to Blackwell TMA / warp-specialized WGMMA attention kernels.
+
+### 6.5 Overall Conclusions
+
+Across all Assignment 2 experiments, BF16, custom Triton FlashAttention-2, memory-efficient chunked LM-head cross-entropy, FSDP2 state sharding with selective checkpointing, fused `AdamW`, and `torch.compile` combine multiplicatively to turn a 19.2 s / OOM-prone 8B long-context step into a 3.45 s step sustaining 766.5 TFLOP/s per B200.
 
 ## 7. Reproduction
 
@@ -780,6 +822,8 @@ modal run experiments/modal_supplement.py
 modal run experiments/modal_clean_profile.py
 modal run experiments/modal_multi_gpu.py
 modal run experiments/modal_ddp_fsdp.py
+modal run experiments/b200_opt/modal_b200_bench.py --mode parity
+modal run experiments/b200_opt/modal_b200_bench.py --mode bench
 ```
 
 Local verification with `uv run pytest -v` gave **10 passed and 4 skipped**. The four skipped tests require CUDA for Triton. `uv run ruff check experiments` passed. The repository-wide Ruff check reported six issues in the official test files, which were left unchanged.

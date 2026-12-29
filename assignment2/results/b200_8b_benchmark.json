@@ -1,0 +1,294 @@
+{
+  "hardware": "2x NVIDIA B200",
+  "torch_version": "2.11.0+cu130",
+  "cuda_version": "13.0",
+  "config": {
+    "vocab_size": 151936,
+    "context_length": 32768,
+    "d_model": 4096,
+    "d_ff": 11008,
+    "num_layers": 34,
+    "num_heads": 32,
+    "rope_theta": 10000.0
+  },
+  "leaderboard_reference_ms": {
+    "naive_baseline": 10000,
+    "stanford_spring_2026_median": 6970,
+    "stanford_spring_2026_top5_cutoff": 4318,
+    "stanford_spring_2026_rank1": 3837
+  },
+  "parity": {
+    "device": "NVIDIA A10 (CUDA 13.0, PyTorch 2.11.0+cu130)",
+    "triton_fa2_vs_sdpa": {
+      "out_max_abs_diff": 0.00390625,
+      "dq_max_abs_diff": 0.015625,
+      "dk_max_abs_diff": 0.015625,
+      "dv_max_abs_diff": 0.03125
+    },
+    "full_model_triton_vs_cs336_basics": {
+      "ref_loss": 5.957435,
+      "opt_loss": 5.956941,
+      "loss_abs_diff": 0.000494,
+      "max_grad_abs_diff": 0.000153,
+      "max_grad_rel_diff": 0.014706,
+      "max_param_step_abs_diff": 0.002441
+    },
+    "full_model_sdpa_vs_cs336_basics": {
+      "ref_loss": 5.957435,
+      "opt_loss": 5.956864,
+      "loss_abs_diff": 0.00057,
+      "max_grad_abs_diff": 0.000183,
+      "max_grad_rel_diff": 0.013158,
+      "max_param_step_abs_diff": 0.002441
+    },
+    "torch_compile_triton_fa2_ok": true
+  },
+  "stages": [
+    {
+      "name": "Stage 0: Baseline (DDP + Full Ckpt + Unfused CE + Py AdamW + Orig FA-2)",
+      "status": "ok",
+      "mean_ms": 19233.26,
+      "min_ms": 18638.77,
+      "times_ms": [
+        18638.77,
+        19827.75
+      ],
+      "peak_mem_gib": 135.23,
+      "tflops_per_gpu": 137.5,
+      "speedup_vs_10s": 0.52,
+      "setup_and_bench_s": 97.1,
+      "loss": 14.5651,
+      "spec": {
+        "name": "Stage 0: Baseline (DDP + Full Ckpt + Unfused CE + Py AdamW + Orig FA-2)",
+        "mode": "baseline_orig",
+        "dist": "ddp",
+        "attn": "orig_triton",
+        "fused_ce": false,
+        "ckpt_layers": 34,
+        "fused_adamw": false,
+        "compile": false,
+        "warmup": 1,
+        "iters": 2
+      }
+    },
+    {
+      "name": "Stage 1: + Two-Pass Blackwell Triton FA-2 (128x64, exp2, causal skip)",
+      "status": "ok",
+      "mean_ms": 4638.09,
+      "min_ms": 4614.61,
+      "times_ms": [
+        4614.61,
+        4658.75,
+        4657.28,
+        4621.73
+      ],
+      "peak_mem_gib": 125.21,
+      "tflops_per_gpu": 570.1,
+      "speedup_vs_10s": 2.16,
+      "setup_and_bench_s": 57.3,
+      "loss": 10.5209,
+      "spec": {
+        "name": "Stage 1: + Two-Pass Blackwell Triton FA-2 (128x64, exp2, causal skip)",
+        "mode": "opt",
+        "dist": "ddp",
+        "attn": "triton_fa2",
+        "fused_ce": false,
+        "ckpt_layers": 34,
+        "fused_adamw": false,
+        "compile": false,
+        "warmup": 2,
+        "iters": 4
+      }
+    },
+    {
+      "name": "Stage 2: + Chunked/Fused LM-Head Cross-Entropy & Fast Ops",
+      "status": "ok",
+      "mean_ms": 4699.76,
+      "min_ms": 4674.76,
+      "times_ms": [
+        4722.16,
+        4674.76,
+        4704.6,
+        4697.53
+      ],
+      "peak_mem_gib": 81.5,
+      "tflops_per_gpu": 562.6,
+      "speedup_vs_10s": 2.13,
+      "setup_and_bench_s": 55.8,
+      "loss": 10.5137,
+      "spec": {
+        "name": "Stage 2: + Chunked/Fused LM-Head Cross-Entropy & Fast Ops",
+        "mode": "opt",
+        "dist": "ddp",
+        "attn": "triton_fa2",
+        "fused_ce": true,
+        "ce_chunk": 2048,
+        "ckpt_layers": 34,
+        "fused_adamw": false,
+        "compile": false,
+        "warmup": 2,
+        "iters": 4
+      }
+    },
+    {
+      "name": "Stage 3: + FSDP2 (Selective Ckpt 10/34) + Fused AdamW (Eager)",
+      "status": "ok",
+      "mean_ms": 3921.86,
+      "min_ms": 3900.1,
+      "times_ms": [
+        3951.25,
+        3920.35,
+        3921.83,
+        3900.1,
+        3915.76
+      ],
+      "peak_mem_gib": 153.07,
+      "tflops_per_gpu": 674.3,
+      "speedup_vs_10s": 2.55,
+      "setup_and_bench_s": 69.4,
+      "loss": 10.8501,
+      "spec": {
+        "name": "Stage 3: + FSDP2 (Selective Ckpt 10/34) + Fused AdamW (Eager)",
+        "mode": "opt",
+        "dist": "fsdp2",
+        "attn": "triton_fa2",
+        "fused_ce": true,
+        "ce_chunk": 2048,
+        "ckpt_layers": 10,
+        "fused_adamw": true,
+        "compile": false,
+        "warmup": 2,
+        "iters": 5
+      }
+    },
+    {
+      "name": "Stage 4b: + torch.compile + DDP (Ckpt 14/34) [Custom Triton FA-2]",
+      "status": "ok",
+      "mean_ms": 4179.66,
+      "min_ms": 4073.11,
+      "times_ms": [
+        4110.97,
+        4287.75,
+        4278.03,
+        4073.11,
+        4148.43
+      ],
+      "peak_mem_gib": 174.08,
+      "tflops_per_gpu": 632.7,
+      "speedup_vs_10s": 2.39,
+      "setup_and_bench_s": 82.6,
+      "loss": 11.8302,
+      "spec": {
+        "name": "Stage 4b: + torch.compile + DDP (Ckpt 14/34) [Custom Triton FA-2]",
+        "mode": "opt",
+        "dist": "ddp",
+        "attn": "triton_fa2",
+        "fused_ce": true,
+        "ce_chunk": 4096,
+        "ckpt_layers": 14,
+        "fused_adamw": true,
+        "compile": true,
+        "warmup": 2,
+        "iters": 5
+      }
+    },
+    {
+      "name": "Stage 4a: + torch.compile + FSDP2 (Ckpt 5/34) [Custom Triton FA-2]",
+      "status": "ok",
+      "mean_ms": 3449.86,
+      "min_ms": 3410.42,
+      "times_ms": [
+        3469.97,
+        3453.31,
+        3452.31,
+        3410.42,
+        3463.3
+      ],
+      "peak_mem_gib": 161.68,
+      "tflops_per_gpu": 766.5,
+      "speedup_vs_10s": 2.9,
+      "setup_and_bench_s": 90.7,
+      "loss": 11.2177,
+      "spec": {
+        "name": "Stage 4a: + torch.compile + FSDP2 (Ckpt 5/34) [Custom Triton FA-2]",
+        "mode": "opt",
+        "dist": "fsdp2",
+        "attn": "triton_fa2",
+        "fused_ce": true,
+        "ce_chunk": 4096,
+        "ckpt_layers": 5,
+        "fused_adamw": true,
+        "compile": true,
+        "warmup": 2,
+        "iters": 5
+      }
+    },
+    {
+      "name": "Stage 4c (Ref): + torch.compile + FSDP2 (Ckpt 5/34) [cuDNN SDPA]",
+      "status": "ok",
+      "mean_ms": 2316.94,
+      "min_ms": 2226.53,
+      "times_ms": [
+        2256.9,
+        2248.49,
+        2226.53,
+        2625.5,
+        2227.29
+      ],
+      "peak_mem_gib": 161.68,
+      "tflops_per_gpu": 1141.3,
+      "speedup_vs_10s": 4.32,
+      "setup_and_bench_s": 69.8,
+      "loss": 11.0748,
+      "spec": {
+        "name": "Stage 4c (Ref): + torch.compile + FSDP2 (Ckpt 5/34) [cuDNN SDPA]",
+        "mode": "opt",
+        "dist": "fsdp2",
+        "attn": "sdpa",
+        "fused_ce": true,
+        "ce_chunk": 4096,
+        "ckpt_layers": 5,
+        "fused_adamw": true,
+        "compile": true,
+        "warmup": 2,
+        "iters": 5
+      }
+    }
+  ],
+  "ablations": [
+    {
+      "name": "Stage 4a-opt: + torch.compile + FSDP2 (Ckpt 2/34) [Custom Triton FA-2]",
+      "status": "ok",
+      "mean_ms": 6192.72,
+      "min_ms": 5990.05,
+      "times_ms": [
+        6492.71,
+        5990.05,
+        6099.27,
+        6219.38,
+        6162.2
+      ],
+      "peak_mem_gib": 169.1,
+      "tflops_per_gpu": 427.0,
+      "speedup_vs_10s": 1.61,
+      "setup_and_bench_s": 75.0,
+      "loss": 11.0665,
+      "spec": {
+        "name": "Stage 4a-opt: + torch.compile + FSDP2 (Ckpt 2/34) [Custom Triton FA-2]",
+        "mode": "opt",
+        "dist": "fsdp2",
+        "attn": "triton_fa2",
+        "fused_ce": true,
+        "ce_chunk": 2048,
+        "ckpt_layers": 2,
+        "fused_adamw": true,
+        "compile": true,
+        "warmup": 2,
+        "iters": 5
+      }
+    }
+  ],
+  "modal_spend_usd": 4.45,
+  "workspace_metered_cost_usd": 26.47,
+  "workspace_billed_cost_usd": 0.0
+}
