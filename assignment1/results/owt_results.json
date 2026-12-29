@@ -1,0 +1,153 @@
+{
+  "owt_run": {
+    "config": {
+      "run_name": "owt_17m",
+      "train_npy": "/data/tokens/owt_train.npy",
+      "val_npy": "/data/tokens/owt_valid.npy",
+      "vocab_size": 32000,
+      "context_length": 256,
+      "d_model": 512,
+      "num_layers": 4,
+      "num_heads": 16,
+      "d_ff": 1344,
+      "rope_theta": 10000.0,
+      "variant": "baseline",
+      "batch_size": 64,
+      "total_steps": 2500,
+      "max_lr": 0.003,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "grad_clip": 1.0,
+      "eval_every": 250,
+      "eval_batches": 32,
+      "seed": 42,
+      "use_bf16": true,
+      "use_compile": false,
+      "save_ckpt_path": "/data/ckpts/owt_baseline.pt"
+    },
+    "gpu_name": "NVIDIA A10",
+    "total_params": 45224448,
+    "non_emb_params": 12456448,
+    "diverged": false,
+    "final_step": 2500,
+    "total_tokens": 40960000,
+    "total_sec": 766.17,
+    "tokens_per_sec": 53460.6,
+    "final_val_loss": 4.5411,
+    "best_val_loss": 4.5411,
+    "history": [
+      {
+        "step": 0,
+        "tokens": 0,
+        "wall_sec": 0.0,
+        "lr": 0.0,
+        "train_loss": 10.396495252847672,
+        "val_loss": 10.396495252847672
+      },
+      {
+        "step": 250,
+        "tokens": 4096000,
+        "wall_sec": 79.35,
+        "lr": 0.0029815877595936752,
+        "train_loss": 6.6634,
+        "val_loss": 5.8274
+      },
+      {
+        "step": 500,
+        "tokens": 8192000,
+        "wall_sec": 155.49,
+        "lr": 0.00283728956412876,
+        "train_loss": 5.5578,
+        "val_loss": 5.3975
+      },
+      {
+        "step": 750,
+        "tokens": 12288000,
+        "wall_sec": 231.75,
+        "lr": 0.0025643301216947507,
+        "train_loss": 5.26,
+        "val_loss": 5.1876
+      },
+      {
+        "step": 1000,
+        "tokens": 16384000,
+        "wall_sec": 308.1,
+        "lr": 0.002192288823281509,
+        "train_loss": 5.0688,
+        "val_loss": 5.0313
+      },
+      {
+        "step": 1250,
+        "tokens": 20480000,
+        "wall_sec": 384.41,
+        "lr": 0.001761482116387649,
+        "train_loss": 4.9184,
+        "val_loss": 4.8977
+      },
+      {
+        "step": 1500,
+        "tokens": 24576000,
+        "wall_sec": 460.7,
+        "lr": 0.0013185945923599213,
+        "train_loss": 4.7941,
+        "val_loss": 4.7899
+      },
+      {
+        "step": 1750,
+        "tokens": 28672000,
+        "wall_sec": 537.05,
+        "lr": 0.000911619986534724,
+        "train_loss": 4.6805,
+        "val_loss": 4.6918
+      },
+      {
+        "step": 2000,
+        "tokens": 32768000,
+        "wall_sec": 613.41,
+        "lr": 0.0005846603123148689,
+        "train_loss": 4.5902,
+        "val_loss": 4.6208
+      },
+      {
+        "step": 2250,
+        "tokens": 36864000,
+        "wall_sec": 689.79,
+        "lr": 0.00037314672370414325,
+        "train_loss": 4.5263,
+        "val_loss": 4.5691
+      },
+      {
+        "step": 2500,
+        "tokens": 40960000,
+        "wall_sec": 766.17,
+        "lr": 0.00030000000000000003,
+        "train_loss": 4.4825,
+        "val_loss": 4.5411
+      }
+    ]
+  },
+  "owt_generations": [
+    {
+      "prompt": "The new study published in Nature found that",
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "num_generated_tokens": 260,
+      "hit_eos": false,
+      "full_text": "The new study published in Nature found that this new study has been created in a study that examined the samples taken by 50,000 participants.\n\nOn one note, the researchers are expected to report that the findings would have been observed by the researchers at an age of 34.\n\nThe authors report, along with the results of this study and the findings, will be published at the University of California.\n\nThe authors conclude that studies in the study did not examine the findings, but did not examine the report.\n\nSome studies suggest that the findings for these findings are highly likely to be published, but they are not needed.\n\nDavid Scott, whose first findings are published in the Journal of the Journal of the Journal of Analyses, is the main authors note.\n\nThe authors note that the data are not the data, the researchers described the findings as a non-cyxophilisms.\n\n\u201cThe authors concluded that the findings were related to this study and the Journal of Health and Human Science, and the National Institute of Medicine, the Journal of AHS.\n\nThe findings showed that the findings are \u201coutly linked to the high number of scientists who identified it with the data in the study.\u201d\n\n\u201cThis research shows that most findings have been observed by the studies with",
+      "generated_text": " this new study has been created in a study that examined the samples taken by 50,000 participants.\n\nOn one note, the researchers are expected to report that the findings would have been observed by the researchers at an age of 34.\n\nThe authors report, along with the results of this study and the findings, will be published at the University of California.\n\nThe authors conclude that studies in the study did not examine the findings, but did not examine the report.\n\nSome studies suggest that the findings for these findings are highly likely to be published, but they are not needed.\n\nDavid Scott, whose first findings are published in the Journal of the Journal of the Journal of Analyses, is the main authors note.\n\nThe authors note that the data are not the data, the researchers described the findings as a non-cyxophilisms.\n\n\u201cThe authors concluded that the findings were related to this study and the Journal of Health and Human Science, and the National Institute of Medicine, the Journal of AHS.\n\nThe findings showed that the findings are \u201coutly linked to the high number of scientists who identified it with the data in the study.\u201d\n\n\u201cThis research shows that most findings have been observed by the studies with"
+    },
+    {
+      "prompt": "In recent years, artificial intelligence has",
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "num_generated_tokens": 260,
+      "hit_eos": false,
+      "full_text": "In recent years, artificial intelligence has recently been in the private intelligence community for over-in-a-service research and research projects.\n\nThe first time the vaccine was developed in early May 2016, in which four people were injured in the same medical area and died in the next few months. In 2004, at least six of his five sons and family members, two young families and a child was injured. He also worked with patients on hospital-related matters, including human health and health.\n\nHe was also known to be an increasing officer in the national hospital, the doctor said.\n\nHe was convicted of death and sentenced to two years in prison for six years. He is the third wife of the son of a resident of the disease.\n\nHe was charged with 13 months in prison. The documents were released in the United States, Australia, Canada, United States, Canada and Canada.\n\nIn a statement, the DEA declined to comply with the charges.\n\nIn 2007, Judge John Williams was arrested in a \"kimes and a minority of the relatives of three families.\"\n\nThe lawsuit is filed in April 2015. It was scheduled to be considered a temporary visa.\n\nThe commission has said the defendant had been detained in the summer of 2015 and has been charged in a felony",
+      "generated_text": " recently been in the private intelligence community for over-in-a-service research and research projects.\n\nThe first time the vaccine was developed in early May 2016, in which four people were injured in the same medical area and died in the next few months. In 2004, at least six of his five sons and family members, two young families and a child was injured. He also worked with patients on hospital-related matters, including human health and health.\n\nHe was also known to be an increasing officer in the national hospital, the doctor said.\n\nHe was convicted of death and sentenced to two years in prison for six years. He is the third wife of the son of a resident of the disease.\n\nHe was charged with 13 months in prison. The documents were released in the United States, Australia, Canada, United States, Canada and Canada.\n\nIn a statement, the DEA declined to comply with the charges.\n\nIn 2007, Judge John Williams was arrested in a \"kimes and a minority of the relatives of three families.\"\n\nThe lawsuit is filed in April 2015. It was scheduled to be considered a temporary visa.\n\nThe commission has said the defendant had been detained in the summer of 2015 and has been charged in a felony"
+    }
+  ]
+}

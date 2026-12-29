@@ -1,0 +1,717 @@
+{
+  "no_rmsnorm_base_lr": {
+    "config": {
+      "run_name": "no_rmsnorm_base_lr",
+      "train_npy": "/data/tokens/ts_train.npy",
+      "val_npy": "/data/tokens/ts_valid.npy",
+      "vocab_size": 10000,
+      "context_length": 256,
+      "d_model": 512,
+      "num_layers": 4,
+      "num_heads": 16,
+      "d_ff": 1344,
+      "rope_theta": 10000.0,
+      "variant": "no_rmsnorm",
+      "batch_size": 64,
+      "total_steps": 2500,
+      "max_lr": 0.003,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "grad_clip": 1.0,
+      "eval_every": 250,
+      "eval_batches": 32,
+      "seed": 42,
+      "use_bf16": true,
+      "use_compile": false,
+      "save_ckpt_path": null
+    },
+    "gpu_name": "NVIDIA A10",
+    "total_params": 22691840,
+    "non_emb_params": 12451840,
+    "diverged": true,
+    "final_step": 138,
+    "total_tokens": 2260992,
+    "total_sec": 28.27,
+    "tokens_per_sec": 79984.3,
+    "final_val_loss": null,
+    "best_val_loss": 15.584009259939194,
+    "history": [
+      {
+        "step": 0,
+        "tokens": 0,
+        "wall_sec": 0.0,
+        "lr": 0.0,
+        "train_loss": 15.584009259939194,
+        "val_loss": 15.584009259939194
+      },
+      {
+        "step": 138,
+        "tokens": 2260992,
+        "wall_sec": 28.27,
+        "lr": 0.002999800403788874,
+        "train_loss": 16626.693359375,
+        "val_loss": null,
+        "diverged": true
+      }
+    ]
+  },
+  "no_rmsnorm_low_lr": {
+    "config": {
+      "run_name": "no_rmsnorm_low_lr",
+      "train_npy": "/data/tokens/ts_train.npy",
+      "val_npy": "/data/tokens/ts_valid.npy",
+      "vocab_size": 10000,
+      "context_length": 256,
+      "d_model": 512,
+      "num_layers": 4,
+      "num_heads": 16,
+      "d_ff": 1344,
+      "rope_theta": 10000.0,
+      "variant": "no_rmsnorm",
+      "batch_size": 64,
+      "total_steps": 2500,
+      "max_lr": 0.0006000000000000001,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "grad_clip": 1.0,
+      "eval_every": 250,
+      "eval_batches": 32,
+      "seed": 42,
+      "use_bf16": true,
+      "use_compile": false,
+      "save_ckpt_path": null
+    },
+    "gpu_name": "NVIDIA A10",
+    "total_params": 22691840,
+    "non_emb_params": 12451840,
+    "diverged": false,
+    "final_step": 2500,
+    "total_tokens": 40960000,
+    "total_sec": 489.41,
+    "tokens_per_sec": 83692.3,
+    "final_val_loss": 1.8274,
+    "best_val_loss": 1.8274,
+    "history": [
+      {
+        "step": 0,
+        "tokens": 0,
+        "wall_sec": 0.0,
+        "lr": 0.0,
+        "train_loss": 15.584009259939194,
+        "val_loss": 15.584009259939194
+      },
+      {
+        "step": 250,
+        "tokens": 4096000,
+        "wall_sec": 50.66,
+        "lr": 0.0005963175519187351,
+        "train_loss": 4.6326,
+        "val_loss": 2.8274
+      },
+      {
+        "step": 500,
+        "tokens": 8192000,
+        "wall_sec": 99.26,
+        "lr": 0.0005674579128257521,
+        "train_loss": 2.5732,
+        "val_loss": 2.4348
+      },
+      {
+        "step": 750,
+        "tokens": 12288000,
+        "wall_sec": 147.93,
+        "lr": 0.0005128660243389502,
+        "train_loss": 2.305,
+        "val_loss": 2.2435
+      },
+      {
+        "step": 1000,
+        "tokens": 16384000,
+        "wall_sec": 196.68,
+        "lr": 0.00043845776465630177,
+        "train_loss": 2.1526,
+        "val_loss": 2.114
+      },
+      {
+        "step": 1250,
+        "tokens": 20480000,
+        "wall_sec": 245.51,
+        "lr": 0.00035229642327752977,
+        "train_loss": 2.0508,
+        "val_loss": 2.0268
+      },
+      {
+        "step": 1500,
+        "tokens": 24576000,
+        "wall_sec": 294.27,
+        "lr": 0.00026371891847198426,
+        "train_loss": 1.9713,
+        "val_loss": 1.963
+      },
+      {
+        "step": 1750,
+        "tokens": 28672000,
+        "wall_sec": 343.06,
+        "lr": 0.0001823239973069448,
+        "train_loss": 1.906,
+        "val_loss": 1.911
+      },
+      {
+        "step": 2000,
+        "tokens": 32768000,
+        "wall_sec": 391.85,
+        "lr": 0.00011693206246297377,
+        "train_loss": 1.8661,
+        "val_loss": 1.869
+      },
+      {
+        "step": 2250,
+        "tokens": 36864000,
+        "wall_sec": 440.63,
+        "lr": 7.462934474082865e-05,
+        "train_loss": 1.8339,
+        "val_loss": 1.8428
+      },
+      {
+        "step": 2500,
+        "tokens": 40960000,
+        "wall_sec": 489.41,
+        "lr": 6.000000000000001e-05,
+        "train_loss": 1.8158,
+        "val_loss": 1.8274
+      }
+    ]
+  },
+  "post_norm": {
+    "config": {
+      "run_name": "post_norm",
+      "train_npy": "/data/tokens/ts_train.npy",
+      "val_npy": "/data/tokens/ts_valid.npy",
+      "vocab_size": 10000,
+      "context_length": 256,
+      "d_model": 512,
+      "num_layers": 4,
+      "num_heads": 16,
+      "d_ff": 1344,
+      "rope_theta": 10000.0,
+      "variant": "post_norm",
+      "batch_size": 64,
+      "total_steps": 2500,
+      "max_lr": 0.003,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "grad_clip": 1.0,
+      "eval_every": 250,
+      "eval_batches": 32,
+      "seed": 42,
+      "use_bf16": true,
+      "use_compile": false,
+      "save_ckpt_path": null
+    },
+    "gpu_name": "NVIDIA A10",
+    "total_params": 22695936,
+    "non_emb_params": 12455936,
+    "diverged": false,
+    "final_step": 2500,
+    "total_tokens": 40960000,
+    "total_sec": 542.14,
+    "tokens_per_sec": 75552.4,
+    "final_val_loss": 1.6823,
+    "best_val_loss": 1.6823,
+    "history": [
+      {
+        "step": 0,
+        "tokens": 0,
+        "wall_sec": 0.0,
+        "lr": 0.0,
+        "train_loss": 9.263058990240097,
+        "val_loss": 9.263058990240097
+      },
+      {
+        "step": 250,
+        "tokens": 4096000,
+        "wall_sec": 55.94,
+        "lr": 0.0029815877595936752,
+        "train_loss": 3.5333,
+        "val_loss": 2.5729
+      },
+      {
+        "step": 500,
+        "tokens": 8192000,
+        "wall_sec": 109.86,
+        "lr": 0.00283728956412876,
+        "train_loss": 2.3909,
+        "val_loss": 2.292
+      },
+      {
+        "step": 750,
+        "tokens": 12288000,
+        "wall_sec": 163.83,
+        "lr": 0.0025643301216947507,
+        "train_loss": 2.1802,
+        "val_loss": 2.1279
+      },
+      {
+        "step": 1000,
+        "tokens": 16384000,
+        "wall_sec": 217.85,
+        "lr": 0.002192288823281509,
+        "train_loss": 2.0511,
+        "val_loss": 2.0132
+      },
+      {
+        "step": 1250,
+        "tokens": 20480000,
+        "wall_sec": 271.89,
+        "lr": 0.001761482116387649,
+        "train_loss": 1.953,
+        "val_loss": 1.9264
+      },
+      {
+        "step": 1500,
+        "tokens": 24576000,
+        "wall_sec": 325.93,
+        "lr": 0.0013185945923599213,
+        "train_loss": 1.8662,
+        "val_loss": 1.8537
+      },
+      {
+        "step": 1750,
+        "tokens": 28672000,
+        "wall_sec": 379.99,
+        "lr": 0.000911619986534724,
+        "train_loss": 1.7941,
+        "val_loss": 1.7915
+      },
+      {
+        "step": 2000,
+        "tokens": 32768000,
+        "wall_sec": 434.03,
+        "lr": 0.0005846603123148689,
+        "train_loss": 1.7429,
+        "val_loss": 1.7366
+      },
+      {
+        "step": 2250,
+        "tokens": 36864000,
+        "wall_sec": 488.09,
+        "lr": 0.00037314672370414325,
+        "train_loss": 1.6994,
+        "val_loss": 1.7021
+      },
+      {
+        "step": 2500,
+        "tokens": 40960000,
+        "wall_sec": 542.14,
+        "lr": 0.00030000000000000003,
+        "train_loss": 1.6752,
+        "val_loss": 1.6823
+      }
+    ]
+  },
+  "nope": {
+    "config": {
+      "run_name": "nope",
+      "train_npy": "/data/tokens/ts_train.npy",
+      "val_npy": "/data/tokens/ts_valid.npy",
+      "vocab_size": 10000,
+      "context_length": 256,
+      "d_model": 512,
+      "num_layers": 4,
+      "num_heads": 16,
+      "d_ff": 1344,
+      "rope_theta": 10000.0,
+      "variant": "nope",
+      "batch_size": 64,
+      "total_steps": 2500,
+      "max_lr": 0.003,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "grad_clip": 1.0,
+      "eval_every": 250,
+      "eval_batches": 32,
+      "seed": 42,
+      "use_bf16": true,
+      "use_compile": false,
+      "save_ckpt_path": null
+    },
+    "gpu_name": "NVIDIA A10",
+    "total_params": 22696448,
+    "non_emb_params": 12456448,
+    "diverged": false,
+    "final_step": 2500,
+    "total_tokens": 40960000,
+    "total_sec": 523.02,
+    "tokens_per_sec": 78313.7,
+    "final_val_loss": 1.7733,
+    "best_val_loss": 1.7733,
+    "history": [
+      {
+        "step": 0,
+        "tokens": 0,
+        "wall_sec": 0.0,
+        "lr": 0.0,
+        "train_loss": 9.255993396043777,
+        "val_loss": 9.255993396043777
+      },
+      {
+        "step": 250,
+        "tokens": 4096000,
+        "wall_sec": 53.97,
+        "lr": 0.0029815877595936752,
+        "train_loss": 3.878,
+        "val_loss": 2.9175
+      },
+      {
+        "step": 500,
+        "tokens": 8192000,
+        "wall_sec": 105.99,
+        "lr": 0.00283728956412876,
+        "train_loss": 2.6241,
+        "val_loss": 2.4346
+      },
+      {
+        "step": 750,
+        "tokens": 12288000,
+        "wall_sec": 158.03,
+        "lr": 0.0025643301216947507,
+        "train_loss": 2.3095,
+        "val_loss": 2.2403
+      },
+      {
+        "step": 1000,
+        "tokens": 16384000,
+        "wall_sec": 210.14,
+        "lr": 0.002192288823281509,
+        "train_loss": 2.152,
+        "val_loss": 2.1059
+      },
+      {
+        "step": 1250,
+        "tokens": 20480000,
+        "wall_sec": 262.25,
+        "lr": 0.001761482116387649,
+        "train_loss": 2.0445,
+        "val_loss": 2.0137
+      },
+      {
+        "step": 1500,
+        "tokens": 24576000,
+        "wall_sec": 314.4,
+        "lr": 0.0013185945923599213,
+        "train_loss": 1.9541,
+        "val_loss": 1.9388
+      },
+      {
+        "step": 1750,
+        "tokens": 28672000,
+        "wall_sec": 366.53,
+        "lr": 0.000911619986534724,
+        "train_loss": 1.8815,
+        "val_loss": 1.8793
+      },
+      {
+        "step": 2000,
+        "tokens": 32768000,
+        "wall_sec": 418.71,
+        "lr": 0.0005846603123148689,
+        "train_loss": 1.8307,
+        "val_loss": 1.826
+      },
+      {
+        "step": 2250,
+        "tokens": 36864000,
+        "wall_sec": 470.87,
+        "lr": 0.00037314672370414325,
+        "train_loss": 1.789,
+        "val_loss": 1.7924
+      },
+      {
+        "step": 2500,
+        "tokens": 40960000,
+        "wall_sec": 523.02,
+        "lr": 0.00030000000000000003,
+        "train_loss": 1.7655,
+        "val_loss": 1.7733
+      }
+    ]
+  },
+  "silu_ffn": {
+    "config": {
+      "run_name": "silu_ffn",
+      "train_npy": "/data/tokens/ts_train.npy",
+      "val_npy": "/data/tokens/ts_valid.npy",
+      "vocab_size": 10000,
+      "context_length": 256,
+      "d_model": 512,
+      "num_layers": 4,
+      "num_heads": 16,
+      "d_ff": 1344,
+      "rope_theta": 10000.0,
+      "variant": "silu",
+      "batch_size": 64,
+      "total_steps": 2500,
+      "max_lr": 0.003,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "grad_clip": 1.0,
+      "eval_every": 250,
+      "eval_batches": 32,
+      "seed": 42,
+      "use_bf16": true,
+      "use_compile": false,
+      "save_ckpt_path": null
+    },
+    "gpu_name": "NVIDIA A10",
+    "total_params": 22827520,
+    "non_emb_params": 12587520,
+    "diverged": false,
+    "final_step": 2500,
+    "total_tokens": 40960000,
+    "total_sec": 543.68,
+    "tokens_per_sec": 75338.1,
+    "final_val_loss": 1.6487,
+    "best_val_loss": 1.6487,
+    "history": [
+      {
+        "step": 0,
+        "tokens": 0,
+        "wall_sec": 0.0,
+        "lr": 0.0,
+        "train_loss": 9.239563256502151,
+        "val_loss": 9.239563256502151
+      },
+      {
+        "step": 250,
+        "tokens": 4096000,
+        "wall_sec": 56.44,
+        "lr": 0.0029815877595936752,
+        "train_loss": 3.6378,
+        "val_loss": 2.6275
+      },
+      {
+        "step": 500,
+        "tokens": 8192000,
+        "wall_sec": 110.35,
+        "lr": 0.00283728956412876,
+        "train_loss": 2.4,
+        "val_loss": 2.2556
+      },
+      {
+        "step": 750,
+        "tokens": 12288000,
+        "wall_sec": 164.35,
+        "lr": 0.0025643301216947507,
+        "train_loss": 2.1346,
+        "val_loss": 2.0712
+      },
+      {
+        "step": 1000,
+        "tokens": 16384000,
+        "wall_sec": 218.44,
+        "lr": 0.002192288823281509,
+        "train_loss": 1.9931,
+        "val_loss": 1.9526
+      },
+      {
+        "step": 1250,
+        "tokens": 20480000,
+        "wall_sec": 272.6,
+        "lr": 0.001761482116387649,
+        "train_loss": 1.8961,
+        "val_loss": 1.8708
+      },
+      {
+        "step": 1500,
+        "tokens": 24576000,
+        "wall_sec": 326.8,
+        "lr": 0.0013185945923599213,
+        "train_loss": 1.813,
+        "val_loss": 1.8026
+      },
+      {
+        "step": 1750,
+        "tokens": 28672000,
+        "wall_sec": 381.01,
+        "lr": 0.000911619986534724,
+        "train_loss": 1.7457,
+        "val_loss": 1.7464
+      },
+      {
+        "step": 2000,
+        "tokens": 32768000,
+        "wall_sec": 435.23,
+        "lr": 0.0005846603123148689,
+        "train_loss": 1.6999,
+        "val_loss": 1.6995
+      },
+      {
+        "step": 2250,
+        "tokens": 36864000,
+        "wall_sec": 489.46,
+        "lr": 0.00037314672370414325,
+        "train_loss": 1.6625,
+        "val_loss": 1.6678
+      },
+      {
+        "step": 2500,
+        "tokens": 40960000,
+        "wall_sec": 543.68,
+        "lr": 0.00030000000000000003,
+        "train_loss": 1.6401,
+        "val_loss": 1.6487
+      }
+    ]
+  },
+  "weight_tying": {
+    "config": {
+      "run_name": "weight_tying",
+      "train_npy": "/data/tokens/ts_train.npy",
+      "val_npy": "/data/tokens/ts_valid.npy",
+      "vocab_size": 10000,
+      "context_length": 256,
+      "d_model": 512,
+      "num_layers": 4,
+      "num_heads": 16,
+      "d_ff": 1344,
+      "rope_theta": 10000.0,
+      "variant": "weight_tying",
+      "batch_size": 64,
+      "total_steps": 2500,
+      "max_lr": 0.003,
+      "min_lr_ratio": 0.1,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "grad_clip": 1.0,
+      "eval_every": 250,
+      "eval_batches": 32,
+      "seed": 42,
+      "use_bf16": true,
+      "use_compile": false,
+      "save_ckpt_path": null
+    },
+    "gpu_name": "NVIDIA A10",
+    "total_params": 17576448,
+    "non_emb_params": 12456448,
+    "diverged": false,
+    "final_step": 2500,
+    "total_tokens": 40960000,
+    "total_sec": 483.39,
+    "tokens_per_sec": 84735.5,
+    "final_val_loss": 1.613,
+    "best_val_loss": 1.613,
+    "history": [
+      {
+        "step": 0,
+        "tokens": 0,
+        "wall_sec": 0.0,
+        "lr": 0.0,
+        "train_loss": 9.31092193722725,
+        "val_loss": 9.31092193722725
+      },
+      {
+        "step": 250,
+        "tokens": 4096000,
+        "wall_sec": 50.01,
+        "lr": 0.0029815877595936752,
+        "train_loss": 3.6706,
+        "val_loss": 2.5586
+      },
+      {
+        "step": 500,
+        "tokens": 8192000,
+        "wall_sec": 98.19,
+        "lr": 0.00283728956412876,
+        "train_loss": 2.3322,
+        "val_loss": 2.2042
+      },
+      {
+        "step": 750,
+        "tokens": 12288000,
+        "wall_sec": 146.33,
+        "lr": 0.0025643301216947507,
+        "train_loss": 2.0933,
+        "val_loss": 2.0325
+      },
+      {
+        "step": 1000,
+        "tokens": 16384000,
+        "wall_sec": 194.5,
+        "lr": 0.002192288823281509,
+        "train_loss": 1.9548,
+        "val_loss": 1.9124
+      },
+      {
+        "step": 1250,
+        "tokens": 20480000,
+        "wall_sec": 242.65,
+        "lr": 0.001761482116387649,
+        "train_loss": 1.8568,
+        "val_loss": 1.8302
+      },
+      {
+        "step": 1500,
+        "tokens": 24576000,
+        "wall_sec": 290.78,
+        "lr": 0.0013185945923599213,
+        "train_loss": 1.7749,
+        "val_loss": 1.7622
+      },
+      {
+        "step": 1750,
+        "tokens": 28672000,
+        "wall_sec": 338.91,
+        "lr": 0.000911619986534724,
+        "train_loss": 1.7086,
+        "val_loss": 1.7073
+      },
+      {
+        "step": 2000,
+        "tokens": 32768000,
+        "wall_sec": 387.05,
+        "lr": 0.0005846603123148689,
+        "train_loss": 1.6634,
+        "val_loss": 1.6608
+      },
+      {
+        "step": 2250,
+        "tokens": 36864000,
+        "wall_sec": 435.23,
+        "lr": 0.00037314672370414325,
+        "train_loss": 1.6272,
+        "val_loss": 1.6311
+      },
+      {
+        "step": 2500,
+        "tokens": 40960000,
+        "wall_sec": 483.39,
+        "lr": 0.00030000000000000003,
+        "train_loss": 1.606,
+        "val_loss": 1.613
+      }
+    ]
+  }
+}
